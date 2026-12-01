@@ -200,6 +200,7 @@ footer svg{height:30px;width:auto;color:#fff}
 @media (max-width:960px){.places{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:620px){.places{grid-template-columns:minmax(0,1fr)}}
 .loc{border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
+.loc img.ph{width:100%;object-fit:cover;display:block;padding:0}
 .loc .ph{aspect-ratio:16/10;background:linear-gradient(140deg,var(--navy-2),var(--blue));color:rgba(255,255,255,.75);display:grid;place-items:center;font-size:13px;text-align:center;padding:12px}
 .loc .bd{padding:22px;display:flex;flex-direction:column;gap:6px;flex-grow:1}
 .loc .kind{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
@@ -220,6 +221,7 @@ footer svg{height:30px;width:auto;color:#fff}
 
 /* galeria */
 .gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:200px;gap:12px}
+.gallery img{width:100%;height:100%;object-fit:cover;border-radius:14px;display:block;min-width:0}
 .gallery div{border-radius:14px;background:linear-gradient(140deg,#DDE4F7,#C3CFF0);display:grid;place-items:center;color:#5A6B9E;font-size:13px;text-align:center;padding:10px}
 .gallery .w2{grid-column:span 2}.gallery .h2{grid-row:span 2}
 @media (max-width:760px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}}
@@ -457,11 +459,11 @@ footer svg{height:30px;width:auto;color:#fff}
           <div class="bd"><span class="kind">Corrida</span><h3>[LOCAL DO TREINO DE CORRIDA]</h3><p>[Dias e horários]</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Bras%C3%ADlia%20DF" target="_blank" rel="noopener">Ver no mapa →</a></div>
         </article>
         <article class="loc">
-          <div class="ph">[FOTO DO TREINO DE CICLISMO]</div>
+          <img class="ph" src="hss-bike.jpg" alt="Atletas da HSS pedalando em prova com bikes de triathlon" loading="lazy" style="object-position:50% 35%">
           <div class="bd"><span class="kind">Ciclismo</span><h3>[LOCAL DO TREINO DE CICLISMO]</h3><p>[Dias e horários]</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Bras%C3%ADlia%20DF" target="_blank" rel="noopener">Ver no mapa →</a></div>
         </article>
         <article class="loc">
-          <div class="ph">[FOTO DA PISCINA]</div>
+          <img class="ph" src="hss-piscina.jpg" alt="Treino de natação em piscina de raias" loading="lazy">
           <div class="bd"><span class="kind">Natação · piscina</span><h3>Clube AABR</h3><p>Setor de Clubes Sul · HSS/WQL Swim Team</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=AABR%20Setor%20de%20Clubes%20Sul%20Bras%C3%ADlia" target="_blank" rel="noopener">Ver no mapa →</a></div>
         </article>
         <article class="loc">
@@ -548,11 +550,11 @@ footer svg{height:30px;width:auto;color:#fff}
         <a class="btn btn-outline" href="https://instagram.com/[PERFIL_HSS]" target="_blank" rel="noopener">Seguir no Instagram</a>
       </div>
       <div class="gallery">
-        <div class="w2 h2">[FOTO DESTAQUE: pódio ou largada]</div>
-        <div>[FOTO: treino de bike]</div>
-        <div>[FOTO: águas abertas]</div>
-        <div>[FOTO: corrida coletiva]</div>
-        <div>[FOTO: transição]</div>
+        <img class="w2 h2" src="hss-grupo.jpg" alt="Atletas da HSS com medalhas após prova à beira do Lago Paranoá" loading="lazy" style="object-position:50% 30%">
+        <img src="hss-bike.jpg" alt="Atleta da HSS em prova de ciclismo" loading="lazy" style="object-position:30% 30%">
+        <img src="hss-piscina.jpg" alt="Treino de natação na piscina" loading="lazy">
+        <img src="hss-coach.jpg" alt="Henrique correndo à beira do lago com o macaquinho HSS" loading="lazy" style="object-position:50% 25%">
+        <img src="hss-hero.jpg" alt="Henrique comemorando na chegada de uma prova" loading="lazy" style="object-position:50% 30%">
       </div>
     </div>
   </section>
