@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primeiro triathlon | HSS — Henrique Siqueira Sports</title>
+<meta name="description" content="Guia para o seu primeiro triathlon: distâncias, equipamento e como a HSS te prepara para a largada.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HSS — Henrique Siqueira Sports">
+<meta property="og:description" content="Assessoria de triathlon, corrida, ciclismo e natação em Brasília desde 2012. Treino individual, avaliação de lactato e acompanhamento por VFC.">
+<meta property="og:image" content="https://guivieirav2.github.io/hss-site/hss-og.jpg">
+<meta name="theme-color" content="#0E1636">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsOrganization","name":"HSS — Henrique Siqueira Sports","sport":["Triathlon","Duathlon","Aquathlon","Xterra","Ciclismo","Corrida","Natação"],"foundingDate":"2012","address":{"@type":"PostalAddress","addressLocality":"Brasília","addressRegion":"DF","addressCountry":"BR"},"email":"henriquetreinamento@gmail.com","telephone":"+55-61-98216-1773"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#3353B2; --blue-2:#4C6FD6; --navy:#0E1636; --navy-2:#16235F; --ink:#141824;
+  --muted:#5A6275; --line:#E3E6EE; --bg:#F5F6F9; --white:#fff;
+  --radius:18px; --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Montserrat,sans-serif;line-height:1.1;margin:0;letter-spacing:-0.01em}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.eyebrow{font-family:Montserrat,sans-serif;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s, background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--blue);color:#fff}
+.btn-primary:hover{background:var(--blue-2)}
+.btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+svg.i{width:20px;height:20px;flex:none}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(14,22,54,.92);backdrop-filter:saturate(1.4) blur(10px);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;flex-wrap:wrap}
+.nav-logo{display:flex;color:#fff}
+.nav-logo svg{height:40px;width:auto}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav ul a{text-decoration:none;font-size:15px;color:#C9D2EE}
+.nav ul a:hover{color:#fff}
+.nav-ctas{display:flex;gap:10px}.li-aluno{display:none}
+.nav ul{gap:22px}
+.nav ul li:nth-child(4),.nav ul li:nth-child(7),.nav ul li:nth-child(8){display:none}
+@media (max-width:1100px){.nav ul{display:none}.nav-ctas{display:none}.nav.open .nav ul li,.nav.open nav ul li{display:list-item}.li-aluno{display:list-item}}
+@media (max-width:920px){.hero-icon{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--navy);color:#fff;padding:96px 0 88px}
+.hero-art{position:absolute;inset:0;pointer-events:none}
+.hero-photo{position:absolute;inset:0;pointer-events:none}
+.hero-photo img{position:absolute;right:0;top:0;height:100%;width:62%;object-fit:cover;object-position:50% 25%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 38%,rgba(14,22,54,.55) 62%,rgba(14,22,54,.15) 100%)}
+@media (max-width:920px){.hero-photo img{width:100%}.hero-photo::after{background:linear-gradient(180deg,rgba(14,22,54,.75),rgba(14,22,54,.92))}}
+.hero-art .band{position:absolute;top:-20%;height:150%;transform:skewX(-28deg)}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center}
+@media (max-width:920px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(38px,5.6vw,66px);font-weight:800;margin:18px 0 20px}
+.hero h1 em{font-style:normal;color:#8FA9F2}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:#C9D2EE;max-width:560px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:36px}
+.chip{font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:#E3E8F8}
+.hero-icon{justify-self:center;color:#fff;width:min(380px,80%);opacity:.95}
+.hero-icon svg{width:100%;height:auto;display:block}
+
+/* stats */
+.stats{background:var(--blue);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-top:34px;padding-bottom:34px}
+@media (max-width:760px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat b{display:block;font-family:Montserrat,sans-serif;font-size:clamp(30px,3.6vw,42px);font-weight:800;line-height:1}
+.stat span{font-size:14px;color:#DCE4FB}
+
+/* sections */
+section{padding:96px 0}
+.sec-head{max-width:720px;margin-bottom:48px}
+.sec-head h2{font-size:clamp(30px,3.6vw,44px);font-weight:800;margin-top:12px}
+.sec-head p{color:var(--muted);font-size:18px;margin-top:16px}
+.alt{background:var(--bg)}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:minmax(0,1fr)}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.card h3{font-size:20px;font-weight:700;margin:16px 0 8px}
+.card p{color:var(--muted);font-size:15.5px}
+.ic{width:48px;height:48px;border-radius:14px;background:#EAEFFC;color:var(--blue);display:grid;place-items:center}
+.ic svg{width:24px;height:24px}
+
+/* metodologia */
+.method{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+@media (max-width:900px){.method{grid-template-columns:minmax(0,1fr)}}
+.science{background:var(--navy);color:#fff;border-radius:24px;padding:36px;position:relative;overflow:hidden}
+.science h3{font-size:24px;font-weight:800;margin-bottom:22px}
+.science .row{display:flex;gap:16px;padding:18px 0;border-top:1px solid rgba(255,255,255,.12)}
+.science .row b{font-family:Montserrat,sans-serif;font-size:15px;display:block;margin-bottom:4px}
+.science .row p{color:#C9D2EE;font-size:15px}
+.science .tag{flex:none;font-family:Montserrat,sans-serif;font-weight:800;font-size:13px;width:54px;height:54px;border-radius:14px;background:var(--blue);display:grid;place-items:center}
+.list{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.list li{display:flex;gap:12px;font-size:16px}
+.list li svg{color:var(--blue);margin-top:3px}
+.team{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.team span{font-size:14px;padding:8px 14px;border-radius:999px;background:#EAEFFC;color:var(--navy-2);font-weight:500}
+
+/* coach */
+.coach{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:center}
+@media (max-width:900px){.coach{grid-template-columns:minmax(0,1fr)}}
+.coach-photo{aspect-ratio:4/5;border-radius:24px;background:linear-gradient(160deg,var(--blue),var(--navy));display:grid;place-items:center;color:rgba(255,255,255,.75);text-align:center;font-size:14px;padding:24px;position:relative;overflow:hidden}
+.coach-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.coach-photo svg{width:30%;opacity:.9;position:absolute;right:18px;bottom:18px;width:72px;color:#fff;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4))}
+.coach h2{font-size:clamp(30px,3.6vw,44px);font-weight:800;margin:12px 0 18px}
+.coach p{color:var(--muted);font-size:17px;margin-bottom:16px}
+.medals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:26px 0}
+.medal{border-radius:16px;padding:18px;text-align:center;border:1px solid var(--line)}
+.medal b{display:block;font-family:Montserrat,sans-serif;font-size:34px;font-weight:800;line-height:1}
+.medal span{font-size:13px;color:var(--muted)}
+.medal.g b{color:#B98A12}.medal.s b{color:#7C8597}.medal.b b{color:#A0612F}
+.timeline{display:grid;gap:10px;margin-top:8px}
+.timeline div{display:flex;gap:14px;font-size:15.5px}
+.timeline b{font-family:Montserrat,sans-serif;color:var(--blue);min-width:48px}
+
+/* conquistas */
+.wins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:900px){.wins{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.wins{grid-template-columns:minmax(0,1fr)}}
+.win{display:flex;gap:14px;align-items:flex-start;padding:20px;border-radius:16px;background:#fff;border:1px solid var(--line);font-weight:500}
+.win svg{color:var(--blue);flex:none;margin-top:2px}
+
+/* planos */
+.toggle{display:inline-flex;padding:5px;border-radius:999px;background:#EAEFFC;margin-bottom:36px;flex-wrap:wrap}
+.toggle button{font:600 15px Inter,sans-serif;border:0;background:transparent;color:var(--navy-2);min-height:44px;padding:0 22px;border-radius:999px;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--blue);color:#fff}
+.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media (max-width:1060px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.plans{grid-template-columns:minmax(0,1fr)}}
+.plan{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;gap:14px;position:relative}
+.plan.featured{border:2px solid var(--blue);box-shadow:0 18px 40px -24px rgba(51,83,178,.55)}
+.plan .badge{position:absolute;top:-13px;left:24px;background:var(--blue);color:#fff;font-size:12px;font-weight:700;letter-spacing:.06em;padding:5px 12px;border-radius:999px}
+.plan h3{font-size:19px;font-weight:700;min-height:46px}
+.plan .sub{font-size:14px;color:var(--muted);min-height:44px}
+.price{font-family:Montserrat,sans-serif}
+.price small{font-size:15px;font-weight:600;color:var(--muted)}
+.price b{font-size:38px;font-weight:800;letter-spacing:-.02em}
+.save{font-size:13px;font-weight:600;color:#1F7A4D;background:#E6F5EC;border-radius:999px;padding:4px 10px;align-self:flex-start;min-height:26px}
+.save[hidden]{display:none}
+.plan ul{list-style:none;padding:0;margin:4px 0 8px;display:grid;gap:8px;font-size:14.5px;color:#2C3242}
+.plan ul li{display:flex;gap:8px}
+.plan ul svg{color:var(--blue);width:18px;height:18px;margin-top:3px}
+.plan .btn{margin-top:auto;justify-content:center}
+.btn-outline{border-color:var(--blue);color:var(--blue)}
+.btn-outline:hover{background:#EAEFFC}
+.note{font-size:14px;color:var(--muted);margin-top:22px}
+
+/* natação */
+.swim{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;background:linear-gradient(120deg,var(--navy) 0%,var(--navy-2) 60%,var(--blue) 140%);color:#fff;border-radius:28px;padding:48px}
+@media (max-width:900px){.swim{grid-template-columns:minmax(0,1fr);padding:32px}}
+.swim h2{font-size:clamp(26px,3vw,36px);font-weight:800;margin:12px 0 14px}
+.swim p{color:#C9D2EE}
+.swim .eyebrow{color:#8FA9F2}
+.place{display:flex;gap:14px;padding:16px 0;border-top:1px solid rgba(255,255,255,.14)}
+.place b{display:block;font-family:Montserrat,sans-serif;font-size:15px}
+.place span{font-size:14px;color:#C9D2EE}
+
+/* cta final */
+.final{background:var(--navy);color:#fff;text-align:center;position:relative;overflow:hidden}
+.final h2{font-size:clamp(32px,4.4vw,54px);font-weight:800;max-width:820px;margin:14px auto 18px}
+.final p{color:#C9D2EE;font-size:18px;max-width:620px;margin:0 auto 34px}
+.final .ctas{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+footer{background:#090E24;color:#8D97B5;font-size:14px;padding:32px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer svg{height:30px;width:auto;color:#fff}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.4)}
+.wa-float svg{width:30px;height:30px}
+:focus-visible{outline:3px solid #8FA9F2;outline-offset:3px}
+
+/* menu mobile */
+.menu-btn{display:none;width:48px;height:48px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:transparent;color:#fff;cursor:pointer;place-items:center}
+.menu-btn svg{width:24px;height:24px}
+@media (max-width:1100px){
+  .menu-btn{display:grid}
+  .nav nav{order:3;flex-basis:100%;display:none;padding-bottom:16px}
+  .nav.open nav{display:block}
+  .nav.open nav ul{display:grid;gap:4px}
+  .nav.open nav ul a{display:block;padding:12px 4px;font-size:17px;border-bottom:1px solid rgba(255,255,255,.08)}
+}
+
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
+@media (max-width:960px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step{position:relative;padding:28px;border-radius:var(--radius);background:#fff;border:1px solid var(--line)}
+.step .n{font-family:Montserrat,sans-serif;font-weight:800;font-size:15px;width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center}
+.step h3{font-size:19px;font-weight:700;margin:18px 0 8px}
+.step p{color:var(--muted);font-size:15px}
+
+/* locais */
+.places{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media (max-width:960px){.places{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.places{grid-template-columns:minmax(0,1fr)}}
+.loc{border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
+.loc img.ph{width:100%;object-fit:cover;display:block;padding:0}
+.loc .ph{aspect-ratio:16/10;background:linear-gradient(140deg,var(--navy-2),var(--blue));color:rgba(255,255,255,.75);display:grid;place-items:center;font-size:13px;text-align:center;padding:12px}
+.loc .bd{padding:22px;display:flex;flex-direction:column;gap:6px;flex-grow:1}
+.loc .kind{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.loc h3{font-size:18px;font-weight:700}
+.loc p{color:var(--muted);font-size:14.5px}
+.loc a.map{margin-top:auto;padding-top:10px;font-weight:600;font-size:14.5px;color:var(--blue);text-decoration:none;min-height:44px;display:flex;align-items:center}
+.loc a.map:hover{text-decoration:underline}
+
+/* depoimentos */
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media (max-width:900px){.quotes{grid-template-columns:minmax(0,1fr)}}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;gap:18px}
+.quote blockquote{margin:0;font-size:16px;color:#2C3242}
+.quote .who{display:flex;gap:12px;align-items:center;margin-top:auto}
+.quote .av{width:48px;height:48px;border-radius:50%;background:#EAEFFC;color:var(--blue);display:grid;place-items:center;font-family:Montserrat,sans-serif;font-weight:800}
+.quote .who b{display:block;font-size:15px}
+.quote .who span{font-size:13px;color:var(--muted)}
+
+/* galeria */
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:200px;gap:12px}
+.gallery img{width:100%;height:100%;object-fit:cover;border-radius:14px;display:block;min-width:0}
+.gallery div{border-radius:14px;background:linear-gradient(140deg,#DDE4F7,#C3CFF0);display:grid;place-items:center;color:#5A6B9E;font-size:13px;text-align:center;padding:10px}
+.gallery .w2{grid-column:span 2}.gallery .h2{grid-row:span 2}
+@media (max-width:760px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}}
+
+/* faq */
+.faq{max-width:860px;display:grid;gap:12px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 24px}
+.faq summary{cursor:pointer;list-style:none;font-family:Montserrat,sans-serif;font-weight:700;font-size:17px;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:26px;color:var(--blue);font-weight:600;flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--muted);padding-bottom:22px;font-size:16px}
+
+/* contato */
+.contact{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:start;text-align:left}
+@media (max-width:900px){.contact{grid-template-columns:minmax(0,1fr)}}
+.form{background:#fff;color:var(--ink);border-radius:24px;padding:32px;display:grid;gap:16px}
+.form label{font-size:14px;font-weight:600;display:grid;gap:6px}
+.form input,.form select,.form textarea{width:100%;min-width:0;font:16px Inter,sans-serif;padding:12px 14px;border-radius:12px;border:1px solid #CBD1DE;min-height:48px;color:var(--ink);background:#fff}
+.form textarea{min-height:96px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid var(--blue);border-color:var(--blue)}
+.form .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:520px){.form .row2{grid-template-columns:minmax(0,1fr)}}
+.form .btn{justify-content:center;width:100%}
+.form small{color:var(--muted);font-size:13px}
+.contact-info{display:grid;gap:14px;margin-top:28px}
+.contact-info a{display:flex;gap:12px;align-items:center;color:#fff;text-decoration:none;font-size:16px;min-height:44px}
+.contact-info a:hover{color:#8FA9F2}
+.socials{display:flex;gap:10px;margin-top:8px}
+.socials a{width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;color:#fff}
+.socials a:hover{background:rgba(255,255,255,.08)}
+
+html{scroll-padding-top:88px}
+.ph-water{color:rgba(255,255,255,.55)}.ph-water svg{width:38%;height:auto}
+/* atalhos para iniciantes */
+.starter{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media (max-width:760px){.starter{grid-template-columns:minmax(0,1fr)}}
+.starter a{display:flex;gap:20px;align-items:center;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:border-color .15s,transform .15s}
+.starter a:hover{border-color:var(--blue);transform:translateY(-2px)}
+.starter h3{font-size:19px;font-weight:700;margin-bottom:4px}
+.starter p{color:var(--muted);font-size:15px}
+.starter .go{margin-left:auto;color:var(--blue);font-weight:700;font-size:22px}
+/* questionário */
+.quiz{background:#fff;border:2px solid var(--blue);border-radius:20px;padding:28px;margin-bottom:40px}
+.quiz-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline;margin-bottom:20px}
+.quiz-head h3{font-size:22px;font-weight:800}
+.quiz-head p{color:var(--muted);font-size:15px}
+.quiz fieldset{border:0;padding:0;margin:0 0 20px;min-width:0}
+.quiz legend{font-family:Montserrat,sans-serif;font-weight:700;font-size:16px;margin-bottom:10px;padding:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt span{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #C9D0E0;font-size:15px;font-weight:500;cursor:pointer;background:#fff}
+.opt span:hover{border-color:var(--blue)}
+.opt input:checked+span{background:var(--blue);border-color:var(--blue);color:#fff}
+.opt input:focus-visible+span{outline:3px solid #8FA9F2;outline-offset:2px}
+.quiz-result{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#EAEFFC;border-radius:14px;padding:20px 22px}
+.quiz-result[hidden]{display:none}
+.quiz-result p{font-size:16px;color:var(--navy-2)}
+.quiz-result b{font-family:Montserrat,sans-serif;font-size:19px;display:block;color:var(--ink)}
+.quiz-result .acts{display:flex;gap:10px;flex-wrap:wrap}
+.plan.picked{outline:3px solid #8FA9F2;outline-offset:4px}
+/* calendário */
+.races{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media (max-width:960px){.races{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.races{grid-template-columns:minmax(0,1fr)}}
+.race{display:flex;gap:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.race .dt{flex:none;width:64px;height:72px;border-radius:14px;background:var(--navy);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.race .dt b{font-family:Montserrat,sans-serif;font-size:26px;font-weight:800}
+.race .dt span{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8FA9F2;margin-top:6px}
+.race .inf{display:flex;flex-direction:column;gap:4px;min-width:0}
+.race h3{font-size:17px;font-weight:700;line-height:1.25}
+.race p{font-size:14px;color:var(--muted)}
+.race a{margin-top:6px;font-size:14px;font-weight:600;color:var(--blue);text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.race a:hover{text-decoration:underline}
+.race.soon{border-color:var(--blue)}
+.race .tag-soon{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:#EAEFFC;color:var(--blue);padding:3px 8px;border-radius:999px}
+/* páginas internas */
+.page-hero{background:var(--navy);color:#fff;padding:80px 0 72px;position:relative;overflow:hidden}
+.page-hero h1{font-size:clamp(36px,5vw,58px);font-weight:800;margin:14px 0 16px;max-width:900px}
+.page-hero p.lead{color:#C9D2EE;font-size:18px;max-width:680px}
+.page-hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.dist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media (max-width:960px){.dist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.dist{grid-template-columns:minmax(0,1fr)}}
+.dist div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.dist div.first{border:2px solid var(--blue)}
+.dist h3{font-size:20px;font-weight:800;margin-bottom:12px}
+.dist dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:15px}
+.dist dt{color:var(--muted)}.dist dd{margin:0;font-weight:600;text-align:right}
+.dist .lbl{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--blue);color:#fff;padding:3px 8px;border-radius:999px;margin-bottom:10px}
+.kit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media (max-width:760px){.kit{grid-template-columns:minmax(0,1fr)}}
+.kit > div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.kit h3{font-size:20px;font-weight:800;margin-bottom:14px}
+/* calculadora */
+.calc{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:start}
+@media (max-width:900px){.calc{grid-template-columns:minmax(0,1fr)}}
+.calc form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;display:grid;gap:18px}
+.calc label{font-size:14px;font-weight:600;display:grid;gap:6px}
+.calc select,.calc input{width:100%;min-width:0;font:16px Inter,sans-serif;padding:12px 14px;border-radius:12px;border:1px solid #CBD1DE;min-height:48px;background:#fff;color:var(--ink)}
+.calc select:focus,.calc input:focus{outline:2px solid var(--blue);border-color:var(--blue)}
+.time{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.calc .btn{justify-content:center}
+.calc .err{color:#B42318;font-size:14px;min-height:20px}
+.res{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
+.res .pace{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:20px}
+.res .pace b{display:block;font-family:Montserrat,sans-serif;font-size:34px;font-weight:800;color:var(--blue);line-height:1.1}
+.res .pace span{font-size:14px;color:var(--muted)}
+.res table{width:100%;border-collapse:collapse;font-size:15px}
+.res th{text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:8px 0;border-bottom:1px solid var(--line)}
+.res td{padding:12px 0;border-bottom:1px solid var(--line)}
+.res td:last-child,.res th:last-child{text-align:right}
+.res h3{font-size:17px;font-weight:700;margin:24px 0 4px}
+.res .small{font-size:13px;color:var(--muted);margin-top:14px}
+.res .empty{color:var(--muted)}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="hss-icon" viewBox="0 0 1000 1000"><path fill="currentColor" fill-rule="evenodd" d="M478.0 999.9 C451.2 998.2 436.4 996.6 417.7 993.4 C406.3 991.5 387.1 987.6 386.5 987.1 C386.3 986.8 392.0 961.4 395.1 948.7 L395.9 945.7 L398.5 946.3 C400.6 946.8 401.4 946.6 402.6 945.5 C406.0 942.3 411.6 941.2 416.7 942.7 C429.6 946.5 433.0 947.1 448.1 947.7 C456.4 948.1 469.0 948.9 476.2 949.6 C490.5 950.9 528.9 950.6 539.3 949.2 C542.3 948.8 550.6 948.1 557.7 947.7 C568.9 947.1 572.1 946.7 580.7 944.5 C586.1 943.0 594.3 941.4 598.7 940.8 C603.2 940.1 610.6 938.4 615.4 936.9 C620.2 935.3 626.0 933.7 628.4 933.2 C630.8 932.8 635.8 931.3 639.6 930.0 C643.4 928.6 649.1 926.8 652.2 926.0 C655.4 925.1 663.5 922.0 670.3 919.0 C677.0 916.1 685.5 912.5 689.0 911.1 C705.5 904.8 745.2 882.1 766.2 867.0 C805.7 838.6 855.6 786.8 877.0 752.2 C879.1 748.8 883.5 741.8 886.7 736.7 C890.0 731.5 894.0 724.7 895.7 721.5 C897.4 718.3 900.9 711.9 903.5 707.2 C907.9 699.2 910.5 693.7 920.1 672.1 C924.7 661.6 929.4 648.1 932.9 635.2 C934.3 630.2 936.2 623.9 937.2 621.2 C938.3 618.6 939.7 612.6 940.5 607.9 C941.3 603.3 942.8 596.7 944.0 593.3 C946.3 586.4 947.4 580.4 948.1 570.3 C948.3 566.6 949.9 556.5 951.5 548.0 L954.5 532.5 L954.5 507.9 C954.5 487.7 954.3 482.0 953.2 475.1 C952.5 470.5 951.2 461.8 950.2 455.6 C949.2 449.5 948.1 439.6 947.7 433.6 C947.2 426.3 946.4 420.6 945.2 415.9 C942.2 404.9 941.4 400.8 940.4 393.6 C940.0 389.8 938.6 384.0 937.5 380.6 C936.3 377.2 934.4 370.7 933.2 366.2 C932.0 361.6 929.0 353.0 926.6 347.1 C924.2 341.1 920.8 332.6 919.2 328.3 C906.3 294.9 874.4 240.3 864.3 234.4 C856.9 230.1 853.1 233.5 842.4 254.0 C834.4 269.4 827.8 281.5 819.1 296.5 C816.2 301.7 811.1 311.1 807.8 317.5 C798.9 334.5 787.5 355.7 780.3 368.3 C776.8 374.5 770.4 385.8 766.0 393.6 C761.7 401.3 755.3 413.2 751.9 419.9 C748.5 426.7 742.3 438.6 738.2 446.4 C725.5 470.5 725.0 473.2 732.2 477.1 L734.5 478.4 L801.9 478.7 L869.4 479.1 L871.7 480.4 C878.7 484.2 878.1 487.3 865.9 509.7 C860.6 519.5 852.2 535.0 847.4 544.4 C842.5 553.7 835.9 566.2 832.6 572.2 C829.4 578.1 825.7 585.1 824.5 587.7 C823.2 590.2 820.9 594.5 819.2 597.0 C817.5 599.6 812.8 608.2 808.6 616.2 C804.4 624.1 798.7 634.7 795.8 639.6 C789.5 650.5 770.7 685.2 759.0 707.4 C754.3 716.4 746.7 730.5 742.1 738.8 C737.5 747.2 729.1 762.4 723.4 772.8 C708.3 800.5 707.3 801.5 694.6 802.7 C690.3 803.2 649.7 803.4 590.5 803.2 L493.5 803.0 L490.5 801.7 C482.2 798.1 483.1 792.3 495.1 771.3 C498.7 764.9 503.5 756.2 505.8 751.8 C508.1 747.4 512.2 740.0 514.8 735.2 C517.5 730.4 521.3 723.2 523.3 719.3 C525.3 715.3 528.0 710.3 529.3 708.1 C533.0 701.8 549.1 672.8 551.6 667.7 C552.9 665.2 558.0 655.8 563.0 646.8 C567.9 637.9 575.8 623.3 580.4 614.4 C585.1 605.4 591.5 593.6 594.6 588.0 C599.9 578.8 607.0 565.7 629.7 523.4 C634.1 515.3 640.0 504.4 642.9 499.3 C645.8 494.1 652.7 481.3 658.2 470.8 C663.7 460.3 672.9 443.4 678.6 433.3 C691.6 410.0 714.2 368.2 722.5 352.2 C725.1 347.1 725.0 342.4 722.2 339.4 C718.6 335.7 715.3 335.2 690.8 335.0 L668.8 334.9 L664.5 336.6 C657.0 339.5 653.6 343.8 643.6 363.0 C638.9 372.1 632.9 383.4 630.2 388.2 C627.6 392.9 623.5 400.4 621.2 404.8 C618.9 409.1 615.3 415.6 613.3 419.2 C611.2 422.8 606.4 431.4 602.6 438.5 C584.1 472.8 584.0 472.8 563.9 474.4 C551.9 475.3 471.5 475.3 467.5 474.4 C465.8 474.0 463.8 472.8 462.6 471.4 L460.5 469.1 L460.9 465.5 C461.2 462.9 463.2 458.4 468.4 448.5 C472.3 441.1 476.7 432.6 478.1 429.5 C479.6 426.5 482.4 421.5 484.5 418.4 C486.6 415.3 490.5 408.3 493.3 402.8 C496.0 397.3 502.0 386.3 506.5 378.4 C511.0 370.5 516.7 360.2 519.1 355.5 C521.4 350.7 525.0 344.1 527.0 340.8 C528.9 337.5 533.3 329.5 536.6 323.2 C548.8 300.1 556.3 286.2 563.5 273.1 C575.0 252.3 601.7 203.3 604.2 198.2 C605.4 195.7 607.8 191.6 609.3 189.0 C610.9 186.4 615.3 178.4 619.1 171.2 C623.0 163.9 629.9 151.2 634.4 142.9 C648.7 116.9 655.0 105.1 662.7 90.0 C669.2 77.2 670.3 75.5 671.4 76.1 C672.1 76.5 672.8 76.8 673.0 76.8 C673.1 76.8 676.8 68.1 681.1 57.4 C685.5 46.7 689.4 37.9 689.8 37.9 C690.3 37.9 695.1 39.9 700.7 42.3 C862.7 113.1 975.5 264.8 996.7 440.5 C1001.3 479.0 1001.3 521.8 996.7 560.2 C969.3 787.5 790.9 967.1 563.5 996.4 C541.3 999.2 495.9 1001.1 478.0 999.9 Z M303.7 960.0 C146.3 892.0 35.7 751.3 7.3 583.0 C-0.4 537.3 -1.6 486.8 4.0 440.5 C30.6 220.4 198.8 44.2 417.7 7.3 C446.8 2.4 467.4 0.8 500.4 0.8 C534.0 0.8 554.5 2.4 584.8 7.6 C596.3 9.6 619.8 14.5 620.9 15.2 C621.3 15.4 611.8 55.5 611.2 56.4 C611.1 56.5 609.7 56.2 608.0 55.8 C605.2 55.1 604.5 55.2 601.5 56.7 C596.4 59.3 587.5 59.1 574.3 56.0 C561.4 53.0 544.3 52.0 506.5 52.0 C459.9 51.9 443.9 53.0 426.8 57.0 C421.0 58.3 413.2 59.8 409.5 60.3 C405.7 60.7 399.2 62.2 395.0 63.5 C390.9 64.9 384.5 66.6 381.0 67.4 C365.8 70.8 319.0 88.5 299.8 98.1 C288.7 103.6 254.3 124.4 247.0 130.0 C243.7 132.5 236.7 137.6 231.4 141.4 C211.7 155.6 158.8 207.8 146.6 225.1 C143.8 229.1 139.0 235.7 136.0 239.9 C124.8 255.0 106.2 286.6 96.7 306.4 C90.1 320.2 76.4 354.8 74.7 362.0 C73.9 365.4 72.2 371.4 70.8 375.3 C69.5 379.2 68.0 384.9 67.5 387.8 C67.0 390.8 65.7 396.1 64.5 399.7 C61.3 410.1 61.0 411.4 59.9 422.1 C59.3 427.6 57.6 437.9 56.1 444.8 L53.5 457.4 L53.2 492.4 C52.9 530.3 52.7 526.5 57.3 553.1 C58.7 560.8 59.8 570.6 60.2 577.7 C60.8 587.7 61.2 590.6 63.1 596.7 C64.3 600.6 66.0 607.5 66.8 612.0 C67.6 616.4 69.1 622.4 70.1 625.3 C71.0 628.2 72.8 634.0 73.9 638.2 C75.1 642.3 78.3 651.4 81.2 658.4 C84.0 665.3 87.8 674.6 89.6 678.9 C97.7 698.9 108.5 719.2 125.3 745.8 C136.9 764.1 140.6 768.0 146.6 768.0 C152.5 768.0 156.1 763.3 169.2 738.5 C173.3 730.7 179.0 720.2 181.8 715.0 C184.7 709.8 188.6 702.5 190.5 698.8 C192.4 695.0 199.5 682.0 206.3 669.9 C213.2 657.8 222.3 641.3 226.6 633.1 C230.8 625.0 237.6 612.0 241.7 604.3 C245.8 596.5 251.6 585.8 254.7 580.4 C262.1 567.5 276.9 540.3 278.1 537.3 C280.4 531.5 278.8 526.7 273.4 523.9 L270.6 522.4 L203.8 522.0 L137.1 521.6 L134.7 520.3 C131.2 518.5 129.9 514.8 130.9 510.5 C131.4 508.7 135.9 499.7 140.9 490.6 C145.8 481.5 152.1 470.0 154.8 465.0 C171.6 433.7 175.3 426.9 179.8 418.8 C182.6 413.9 186.4 406.7 188.3 403.0 C190.2 399.2 194.2 391.9 197.1 386.8 C200.1 381.7 204.0 374.4 206.0 370.6 C207.9 366.8 213.6 356.2 218.6 347.0 C230.6 325.3 243.2 302.2 259.4 272.0 C266.6 258.5 275.2 242.8 278.5 237.0 C281.7 231.3 286.6 222.6 289.4 217.7 C295.0 207.7 299.0 203.0 304.0 200.7 L307.4 199.1 L392.5 198.7 C439.3 198.5 485.9 198.5 496.0 198.7 L514.5 199.2 L517.1 200.8 C520.5 202.9 521.6 205.9 520.6 210.8 C519.8 214.4 515.8 222.1 501.5 247.8 C497.2 255.6 490.1 268.4 485.7 276.3 C481.4 284.3 477.1 291.9 476.3 293.3 C475.5 294.7 470.6 304.1 465.4 314.2 C453.2 337.7 445.9 351.2 439.4 362.6 C436.6 367.5 428.9 381.8 422.5 394.3 C416.0 406.8 408.7 420.3 406.2 424.2 C403.7 428.2 399.3 435.8 396.5 441.2 C393.6 446.6 388.9 455.0 386.0 460.0 C383.1 464.9 377.8 474.8 374.1 482.0 C367.3 495.1 353.6 520.6 342.7 540.4 C335.2 554.2 324.1 575.1 319.4 584.5 C317.4 588.6 314.2 594.4 312.3 597.5 C307.1 606.3 292.2 633.2 287.1 643.0 C283.0 650.8 282.5 652.3 282.5 655.9 L282.5 660.0 L285.0 662.4 C288.9 666.1 292.2 666.4 318.0 666.2 L340.5 665.9 L344.7 663.9 C351.0 660.8 351.7 659.7 376.4 613.6 C380.8 605.5 387.9 592.5 392.1 584.8 C396.4 577.0 403.7 563.3 408.4 554.2 C418.4 535.0 422.0 530.4 428.9 528.1 L432.8 526.8 L484.5 526.9 C539.5 526.9 539.7 526.9 543.0 530.4 C546.4 534.0 545.6 537.0 536.8 554.1 C532.5 562.4 527.3 572.2 525.2 575.8 C523.2 579.3 517.9 589.1 513.5 597.4 C509.2 605.7 502.5 618.1 498.8 624.8 C495.0 631.6 488.9 642.8 485.2 649.7 C471.1 676.3 461.6 693.8 455.2 705.3 C451.6 711.8 445.2 723.7 441.0 731.6 C426.4 759.5 421.0 769.5 417.9 775.1 C416.1 778.1 412.8 784.1 410.5 788.2 C408.2 792.4 404.3 799.3 401.8 803.6 C399.3 807.8 395.2 815.2 392.8 820.0 C390.5 824.8 384.3 836.4 379.2 845.8 C374.1 855.2 368.4 865.9 366.6 869.6 C364.8 873.3 361.2 879.8 358.7 884.0 C356.1 888.3 351.0 897.6 347.2 904.8 C337.3 923.5 335.6 926.4 334.2 926.3 C333.2 926.2 323.2 949.7 318.5 963.4 C318.0 964.7 317.5 965.7 317.2 965.7 C317.0 965.7 310.9 963.1 303.7 960.0 Z"/></symbol>
+    <symbol id="hss-logo" viewBox="0 0 3080 1000"><path fill="currentColor" fill-rule="evenodd" d="M478.0 999.9 C451.2 998.2 436.4 996.6 417.7 993.4 C406.3 991.5 387.1 987.6 386.5 987.1 C386.3 986.8 392.0 961.4 395.1 948.7 L395.9 945.7 L398.5 946.3 C400.6 946.8 401.4 946.6 402.6 945.5 C406.0 942.3 411.6 941.2 416.7 942.7 C429.6 946.5 433.0 947.1 448.1 947.7 C456.4 948.1 469.0 948.9 476.2 949.6 C490.5 950.9 528.9 950.6 539.3 949.2 C542.3 948.8 550.6 948.1 557.7 947.7 C568.9 947.1 572.1 946.7 580.7 944.5 C586.1 943.0 594.3 941.4 598.7 940.8 C603.2 940.1 610.6 938.4 615.4 936.9 C620.2 935.3 626.0 933.7 628.4 933.2 C630.8 932.8 635.8 931.3 639.6 930.0 C643.4 928.6 649.1 926.8 652.2 926.0 C655.4 925.1 663.5 922.0 670.3 919.0 C677.0 916.1 685.5 912.5 689.0 911.1 C705.5 904.8 745.2 882.1 766.2 867.0 C805.7 838.6 855.6 786.8 877.0 752.2 C879.1 748.8 883.5 741.8 886.7 736.7 C890.0 731.5 894.0 724.7 895.7 721.5 C897.4 718.3 900.9 711.9 903.5 707.2 C907.9 699.2 910.5 693.7 920.1 672.1 C924.7 661.6 929.4 648.1 932.9 635.2 C934.3 630.2 936.2 623.9 937.2 621.2 C938.3 618.6 939.7 612.6 940.5 607.9 C941.3 603.3 942.8 596.7 944.0 593.3 C946.3 586.4 947.4 580.4 948.1 570.3 C948.3 566.6 949.9 556.5 951.5 548.0 L954.5 532.5 L954.5 507.9 C954.5 487.7 954.3 482.0 953.2 475.1 C952.5 470.5 951.2 461.8 950.2 455.6 C949.2 449.5 948.1 439.6 947.7 433.6 C947.2 426.3 946.4 420.6 945.2 415.9 C942.2 404.9 941.4 400.8 940.4 393.6 C940.0 389.8 938.6 384.0 937.5 380.6 C936.3 377.2 934.4 370.7 933.2 366.2 C932.0 361.6 929.0 353.0 926.6 347.1 C924.2 341.1 920.8 332.6 919.2 328.3 C906.3 294.9 874.4 240.3 864.3 234.4 C856.9 230.1 853.1 233.5 842.4 254.0 C834.4 269.4 827.8 281.5 819.1 296.5 C816.2 301.7 811.1 311.1 807.8 317.5 C798.9 334.5 787.5 355.7 780.3 368.3 C776.8 374.5 770.4 385.8 766.0 393.6 C761.7 401.3 755.3 413.2 751.9 419.9 C748.5 426.7 742.3 438.6 738.2 446.4 C725.5 470.5 725.0 473.2 732.2 477.1 L734.5 478.4 L801.9 478.7 L869.4 479.1 L871.7 480.4 C878.7 484.2 878.1 487.3 865.9 509.7 C860.6 519.5 852.2 535.0 847.4 544.4 C842.5 553.7 835.9 566.2 832.6 572.2 C829.4 578.1 825.7 585.1 824.5 587.7 C823.2 590.2 820.9 594.5 819.2 597.0 C817.5 599.6 812.8 608.2 808.6 616.2 C804.4 624.1 798.7 634.7 795.8 639.6 C789.5 650.5 770.7 685.2 759.0 707.4 C754.3 716.4 746.7 730.5 742.1 738.8 C737.5 747.2 729.1 762.4 723.4 772.8 C708.3 800.5 707.3 801.5 694.6 802.7 C690.3 803.2 649.7 803.4 590.5 803.2 L493.5 803.0 L490.5 801.7 C482.2 798.1 483.1 792.3 495.1 771.3 C498.7 764.9 503.5 756.2 505.8 751.8 C508.1 747.4 512.2 740.0 514.8 735.2 C517.5 730.4 521.3 723.2 523.3 719.3 C525.3 715.3 528.0 710.3 529.3 708.1 C533.0 701.8 549.1 672.8 551.6 667.7 C552.9 665.2 558.0 655.8 563.0 646.8 C567.9 637.9 575.8 623.3 580.4 614.4 C585.1 605.4 591.5 593.6 594.6 588.0 C599.9 578.8 607.0 565.7 629.7 523.4 C634.1 515.3 640.0 504.4 642.9 499.3 C645.8 494.1 652.7 481.3 658.2 470.8 C663.7 460.3 672.9 443.4 678.6 433.3 C691.6 410.0 714.2 368.2 722.5 352.2 C725.1 347.1 725.0 342.4 722.2 339.4 C718.6 335.7 715.3 335.2 690.8 335.0 L668.8 334.9 L664.5 336.6 C657.0 339.5 653.6 343.8 643.6 363.0 C638.9 372.1 632.9 383.4 630.2 388.2 C627.6 392.9 623.5 400.4 621.2 404.8 C618.9 409.1 615.3 415.6 613.3 419.2 C611.2 422.8 606.4 431.4 602.6 438.5 C584.1 472.8 584.0 472.8 563.9 474.4 C551.9 475.3 471.5 475.3 467.5 474.4 C465.8 474.0 463.8 472.8 462.6 471.4 L460.5 469.1 L460.9 465.5 C461.2 462.9 463.2 458.4 468.4 448.5 C472.3 441.1 476.7 432.6 478.1 429.5 C479.6 426.5 482.4 421.5 484.5 418.4 C486.6 415.3 490.5 408.3 493.3 402.8 C496.0 397.3 502.0 386.3 506.5 378.4 C511.0 370.5 516.7 360.2 519.1 355.5 C521.4 350.7 525.0 344.1 527.0 340.8 C528.9 337.5 533.3 329.5 536.6 323.2 C548.8 300.1 556.3 286.2 563.5 273.1 C575.0 252.3 601.7 203.3 604.2 198.2 C605.4 195.7 607.8 191.6 609.3 189.0 C610.9 186.4 615.3 178.4 619.1 171.2 C623.0 163.9 629.9 151.2 634.4 142.9 C648.7 116.9 655.0 105.1 662.7 90.0 C669.2 77.2 670.3 75.5 671.4 76.1 C672.1 76.5 672.8 76.8 673.0 76.8 C673.1 76.8 676.8 68.1 681.1 57.4 C685.5 46.7 689.4 37.9 689.8 37.9 C690.3 37.9 695.1 39.9 700.7 42.3 C862.7 113.1 975.5 264.8 996.7 440.5 C1001.3 479.0 1001.3 521.8 996.7 560.2 C969.3 787.5 790.9 967.1 563.5 996.4 C541.3 999.2 495.9 1001.1 478.0 999.9 Z M303.7 960.0 C146.3 892.0 35.7 751.3 7.3 583.0 C-0.4 537.3 -1.6 486.8 4.0 440.5 C30.6 220.4 198.8 44.2 417.7 7.3 C446.8 2.4 467.4 0.8 500.4 0.8 C534.0 0.8 554.5 2.4 584.8 7.6 C596.3 9.6 619.8 14.5 620.9 15.2 C621.3 15.4 611.8 55.5 611.2 56.4 C611.1 56.5 609.7 56.2 608.0 55.8 C605.2 55.1 604.5 55.2 601.5 56.7 C596.4 59.3 587.5 59.1 574.3 56.0 C561.4 53.0 544.3 52.0 506.5 52.0 C459.9 51.9 443.9 53.0 426.8 57.0 C421.0 58.3 413.2 59.8 409.5 60.3 C405.7 60.7 399.2 62.2 395.0 63.5 C390.9 64.9 384.5 66.6 381.0 67.4 C365.8 70.8 319.0 88.5 299.8 98.1 C288.7 103.6 254.3 124.4 247.0 130.0 C243.7 132.5 236.7 137.6 231.4 141.4 C211.7 155.6 158.8 207.8 146.6 225.1 C143.8 229.1 139.0 235.7 136.0 239.9 C124.8 255.0 106.2 286.6 96.7 306.4 C90.1 320.2 76.4 354.8 74.7 362.0 C73.9 365.4 72.2 371.4 70.8 375.3 C69.5 379.2 68.0 384.9 67.5 387.8 C67.0 390.8 65.7 396.1 64.5 399.7 C61.3 410.1 61.0 411.4 59.9 422.1 C59.3 427.6 57.6 437.9 56.1 444.8 L53.5 457.4 L53.2 492.4 C52.9 530.3 52.7 526.5 57.3 553.1 C58.7 560.8 59.8 570.6 60.2 577.7 C60.8 587.7 61.2 590.6 63.1 596.7 C64.3 600.6 66.0 607.5 66.8 612.0 C67.6 616.4 69.1 622.4 70.1 625.3 C71.0 628.2 72.8 634.0 73.9 638.2 C75.1 642.3 78.3 651.4 81.2 658.4 C84.0 665.3 87.8 674.6 89.6 678.9 C97.7 698.9 108.5 719.2 125.3 745.8 C136.9 764.1 140.6 768.0 146.6 768.0 C152.5 768.0 156.1 763.3 169.2 738.5 C173.3 730.7 179.0 720.2 181.8 715.0 C184.7 709.8 188.6 702.5 190.5 698.8 C192.4 695.0 199.5 682.0 206.3 669.9 C213.2 657.8 222.3 641.3 226.6 633.1 C230.8 625.0 237.6 612.0 241.7 604.3 C245.8 596.5 251.6 585.8 254.7 580.4 C262.1 567.5 276.9 540.3 278.1 537.3 C280.4 531.5 278.8 526.7 273.4 523.9 L270.6 522.4 L203.8 522.0 L137.1 521.6 L134.7 520.3 C131.2 518.5 129.9 514.8 130.9 510.5 C131.4 508.7 135.9 499.7 140.9 490.6 C145.8 481.5 152.1 470.0 154.8 465.0 C171.6 433.7 175.3 426.9 179.8 418.8 C182.6 413.9 186.4 406.7 188.3 403.0 C190.2 399.2 194.2 391.9 197.1 386.8 C200.1 381.7 204.0 374.4 206.0 370.6 C207.9 366.8 213.6 356.2 218.6 347.0 C230.6 325.3 243.2 302.2 259.4 272.0 C266.6 258.5 275.2 242.8 278.5 237.0 C281.7 231.3 286.6 222.6 289.4 217.7 C295.0 207.7 299.0 203.0 304.0 200.7 L307.4 199.1 L392.5 198.7 C439.3 198.5 485.9 198.5 496.0 198.7 L514.5 199.2 L517.1 200.8 C520.5 202.9 521.6 205.9 520.6 210.8 C519.8 214.4 515.8 222.1 501.5 247.8 C497.2 255.6 490.1 268.4 485.7 276.3 C481.4 284.3 477.1 291.9 476.3 293.3 C475.5 294.7 470.6 304.1 465.4 314.2 C453.2 337.7 445.9 351.2 439.4 362.6 C436.6 367.5 428.9 381.8 422.5 394.3 C416.0 406.8 408.7 420.3 406.2 424.2 C403.7 428.2 399.3 435.8 396.5 441.2 C393.6 446.6 388.9 455.0 386.0 460.0 C383.1 464.9 377.8 474.8 374.1 482.0 C367.3 495.1 353.6 520.6 342.7 540.4 C335.2 554.2 324.1 575.1 319.4 584.5 C317.4 588.6 314.2 594.4 312.3 597.5 C307.1 606.3 292.2 633.2 287.1 643.0 C283.0 650.8 282.5 652.3 282.5 655.9 L282.5 660.0 L285.0 662.4 C288.9 666.1 292.2 666.4 318.0 666.2 L340.5 665.9 L344.7 663.9 C351.0 660.8 351.7 659.7 376.4 613.6 C380.8 605.5 387.9 592.5 392.1 584.8 C396.4 577.0 403.7 563.3 408.4 554.2 C418.4 535.0 422.0 530.4 428.9 528.1 L432.8 526.8 L484.5 526.9 C539.5 526.9 539.7 526.9 543.0 530.4 C546.4 534.0 545.6 537.0 536.8 554.1 C532.5 562.4 527.3 572.2 525.2 575.8 C523.2 579.3 517.9 589.1 513.5 597.4 C509.2 605.7 502.5 618.1 498.8 624.8 C495.0 631.6 488.9 642.8 485.2 649.7 C471.1 676.3 461.6 693.8 455.2 705.3 C451.6 711.8 445.2 723.7 441.0 731.6 C426.4 759.5 421.0 769.5 417.9 775.1 C416.1 778.1 412.8 784.1 410.5 788.2 C408.2 792.4 404.3 799.3 401.8 803.6 C399.3 807.8 395.2 815.2 392.8 820.0 C390.5 824.8 384.3 836.4 379.2 845.8 C374.1 855.2 368.4 865.9 366.6 869.6 C364.8 873.3 361.2 879.8 358.7 884.0 C356.1 888.3 351.0 897.6 347.2 904.8 C337.3 923.5 335.6 926.4 334.2 926.3 C333.2 926.2 323.2 949.7 318.5 963.4 C318.0 964.7 317.5 965.7 317.2 965.7 C317.0 965.7 310.9 963.1 303.7 960.0 Z"/><path fill="currentColor" d="M1581.3582484283547 645.0V145.0H1758.7417298937785V645.0ZM1162.9743623094155 645.0V145.0H1340.3578437748392V645.0ZM1327.7008887925429 450.07478864079775V332.56069802731406H1593.7373943203988V450.07478864079775ZM2144.025146325602 654.8769781053544Q2067.1888575764146 654.8769781053544 1996.0018064889082 639.7046390635162Q1924.814755401402 624.5323000216779 1880.1452272563047 600.345220030349L1938.4600043355733 495.6638846737481Q1980.7216272852086 517.4864513331888 2035.9176746874773 531.0947322783438Q2091.1137220897463 544.7030132234988 2145.2600043355733 544.7030132234988Q2182.3655177397213 544.7030132234988 2204.4065105860254 539.6046499024496Q2226.447503432329 534.5062865814003 2236.7271190114893 525.3316713635378Q2247.0067345906496 516.1570561456753 2247.0067345906496 504.03912854975067Q2247.0067345906496 487.1428571428571 2227.6511164101453 477.1799804899198Q2208.295498229641 467.21710383698246 2176.7152612182963 460.75168003468457Q2145.135024206951 454.28625623238673 2107.3190259411804 447.88234337741164Q2069.50302767541 441.4784305224366 2031.3783149071464 431.58925861695207Q1993.2536021388828 421.7000867114676 1961.673365127538 405.60399956644267Q1930.0931281161934 389.5079124214177 1910.737509935689 363.1655105137654Q1891.3818917551846 336.8231086061131 1891.3818917551846 296.8231086061131Q1891.3818917551846 252.38944287882066 1922.1134185996098 215.72675048775196Q1952.844945444035 179.06405809668325 2014.5549028108967 157.0935399956644Q2076.2648601777587 135.12302189464555 2169.061247199942 135.12302189464555Q2230.1228701495775 135.12302189464555 2289.6718259989884 146.05896379796226Q2349.2207818483994 156.99490570127898 2395.680786183973 178.91610665510518L2341.5643904906424 283.3264686754823Q2296.6788640797745 264.09007153696075 2252.843102825349 254.69352915673096Q2209.007341570923 245.29698677650117 2167.548580099718 245.29698677650117Q2130.998684876075 245.29698677650117 2108.648977527278 251.35595057446346Q2086.299270178481 257.41491437242576 2076.4672736469397 267.4393019726859Q2066.6352771153984 277.463689572946 2066.6352771153984 289.80327335790156Q2066.6352771153984 306.2069152395404 2085.990895295903 315.9234771298504Q2105.3465134764074 325.64003902016043 2136.926750487752 331.74831996531543Q2168.506987499097 337.8566009104704 2206.6317002673604 344.1250270973336Q2244.756413035624 350.3934532841968 2282.572411301395 360.17179709516586Q2320.388409567165 369.95014090613483 2351.96864657851 385.9353999566443Q2383.548883589855 401.92065900715374 2402.9045017703593 428.01674615217865Q2422.2601199508636 454.11283329720357 2422.2601199508636 493.39854758291784Q2422.2601199508636 537.1179275959246 2391.389688561312 573.7806199869933Q2360.519257171761 610.443312378062 2298.9791097622665 632.6601452417083Q2237.4389623527713 654.8769781053544 2144.025146325602 654.8769781053544ZM2763.2441939446494 654.8769781053544Q2686.4079051954623 654.8769781053544 2615.220854107956 639.7046390635162Q2544.0338030204493 624.5323000216779 2499.3642748753523 600.345220030349L2557.679051954621 495.6638846737481Q2599.940674904256 517.4864513331888 2655.136722306525 531.0947322783438Q2710.332769708794 544.7030132234988 2764.479051954621 544.7030132234988Q2801.5845653587685 544.7030132234988 2823.6255582050726 539.6046499024496Q2845.6665510513767 534.5062865814003 2855.946166630537 525.3316713635378Q2866.225782209697 516.1570561456753 2866.225782209697 504.03912854975067Q2866.225782209697 487.1428571428571 2846.870164029193 477.1799804899198Q2827.5145458486886 467.21710383698246 2795.934308837344 460.75168003468457Q2764.354071825999 454.28625623238673 2726.5380735602284 447.88234337741164Q2688.7220752944577 441.4784305224366 2650.597362526194 431.58925861695207Q2612.4726497579304 421.7000867114676 2580.8924127465857 405.60399956644267Q2549.312175735241 389.5079124214177 2529.9565575547367 363.1655105137654Q2510.6009393742324 336.8231086061131 2510.6009393742324 296.8231086061131Q2510.6009393742324 252.38944287882066 2541.332466218658 215.72675048775196Q2572.0639930630828 179.06405809668325 2633.7739504299443 157.0935399956644Q2695.4839077968063 135.12302189464555 2788.2802948189897 135.12302189464555Q2849.341917768625 135.12302189464555 2908.890873618036 146.05896379796226Q2968.439829467447 156.99490570127898 3014.8998338030206 178.91610665510518L2960.78343810969 283.3264686754823Q2915.897911698822 264.09007153696075 2872.062150444396 254.69352915673096Q2828.22638918997 245.29698677650117 2786.7676277187657 245.29698677650117Q2750.2177324951226 245.29698677650117 2727.8680251463256 251.35595057446346Q2705.5183177975287 257.41491437242576 2695.6863212659873 267.4393019726859Q2685.854324734446 277.463689572946 2685.854324734446 289.80327335790156Q2685.854324734446 306.2069152395404 2705.2099429149503 315.9234771298504Q2724.565561095455 325.64003902016043 2756.1457981067997 331.74831996531543Q2787.7260351181444 337.8566009104704 2825.850747886408 344.1250270973336Q2863.9754606546717 350.3934532841968 2901.791458920442 360.17179709516586Q2939.6074571862127 369.95014090613483 2971.1876941975574 385.9353999566443Q3002.767931208902 401.92065900715374 3022.1235493894064 428.01674615217865Q3041.479167569911 454.11283329720357 3041.479167569911 493.39854758291784Q3041.479167569911 537.1179275959246 3010.60873618036 573.7806199869933Q2979.738304790809 610.443312378062 2918.1981573813136 632.6601452417083Q2856.658009971819 654.8769781053544 2763.2441939446494 654.8769781053544Z"/><path fill="currentColor" d="M1175.8761983496668 866.0V790.0H1191.5756792773668V866.0ZM1116.4247550189893 866.0V790.0H1132.1242359466894V866.0ZM1130.82063788531 833.4510247437366V821.3687287479484H1177.0744653520119V833.4510247437366ZM1218.4137160579503 866.0V790.0H1280.190755881881V801.857668700257H1234.0506251178908V854.142331299743H1281.8687492785773V866.0ZM1232.8523581155457 833.1880220494875V821.6317314421975H1275.0201586988774V833.1880220494875ZM1303.4663134605478 866.0V790.0H1316.4021685960906L1369.475372451091 848.5406175095228H1363.0116145928644V790.0H1378.6172377189253V866.0H1365.6813825833824L1312.608178728382 807.4593824904772H1319.0719365866087V866.0ZM1405.4552744995087 866.0V790.0H1440.0632212184087Q1457.0120939834064 790.0 1466.6472568700538 797.1886442042675Q1476.282419756701 804.3772884085349 1476.282419756701 817.0558093586449Q1476.282419756701 825.3774339599269 1471.9330914503337 831.3979997522529Q1467.5837631439663 837.418565544579 1459.5134411115114 840.6424814963922Q1451.4431190790565 843.8663974482054 1440.2196508878071 843.8663974482054H1414.1403598877816L1421.1547554272088 837.4943866712086V866.0ZM1460.7779579801295 866.0 1439.338439158392 838.4088179368864H1456.2049011545575L1477.7810369692088 866.0ZM1421.1547554272088 838.9937926976557 1414.1403598877816 832.1977931931498H1439.5636821475728Q1449.9153138997356 832.1977931931498 1455.1808178679112 828.2021739803661Q1460.446321836087 824.2065547675822 1460.446321836087 817.0558093586449Q1460.446321836087 809.8105317271066 1455.1808178679112 805.8621786256233Q1449.9153138997356 801.9138255241398 1439.5636821475728 801.9138255241398H1414.1403598877816L1421.1547554272088 795.0232937970333ZM1497.8872874865217 866.0V790.0H1513.5867684142218V866.0ZM1580.0531547142543 867.0754172989377Q1570.214600867722 867.0754172989377 1561.8423940956186 864.1439887275092Q1553.4701873235153 861.2125601560806 1547.3218915944774 855.9328066643957Q1541.1735958654394 850.6530531727107 1537.762858687757 843.5437354547282Q1534.3521215100745 836.4344177367457 1534.3521215100745 828.0Q1534.3521215100745 819.5515430572837 1537.762858687757 812.4492449422864Q1541.1735958654394 805.3469468272893 1547.3352889660212 800.0535527799941Q1553.4969820666029 794.760158732699 1561.8328773420394 791.8423707168806Q1570.1687726174757 788.9245827010623 1580.0302405891312 788.9245827010623Q1589.9073515277264 788.9245827010623 1598.205165739137 791.8255579390355Q1606.5029799505476 794.7265331770088 1612.642267102168 799.9894738908488Q1618.7815542537885 805.2524146046886 1622.192291431471 812.387335604348Q1625.6030286091536 819.5222566040073 1625.6030286091536 828.00945322226Q1625.6030286091536 836.4826106345421 1622.192291431471 843.6150980149267Q1618.7815542537885 850.7475853953114 1612.642267102168 856.0105261091512Q1606.5029799505476 861.2734668229912 1598.205165739137 864.1744420609645Q1589.9073515277264 867.0754172989377 1580.0531547142543 867.0754172989377ZM1607.733292537183 882.6647728469233Q1603.1748690319 882.6647728469233 1599.0419394722985 881.7278764980954Q1594.9090099126972 880.7909801492676 1590.8151877704454 878.6860053884984Q1586.7213656281936 876.5810306277291 1582.362130983584 873.1572884085349Q1578.002896338974 869.7335461893407 1572.855245670761 864.6793614319779L1589.5225188062532 860.8119779505125Q1592.9525507248009 864.8291208076554 1596.009754227184 867.2841460468861Q1599.066957729567 869.7391712861169 1602.011008689446 870.7968071598898Q1604.9550596493252 871.8544430336626 1608.0185684281032 871.8544430336626Q1616.4194400212837 871.8544430336626 1622.600588603354 865.7398098541389L1629.7787173600298 873.5691090396705Q1621.337651766183 882.6647728469233 1607.733292537183 882.6647728469233ZM1580.0302405891312 854.7516422532594Q1586.4449978040602 854.7516422532594 1591.8413821364522 852.7870595521972Q1597.2377664688443 850.822476851135 1601.2673065517388 847.178091776494Q1605.2968466346335 843.5337067018531 1607.5318886615864 838.6516209058678Q1609.7669306885396 833.7695351098826 1609.7669306885396 828.0Q1609.7669306885396 822.1305880895605 1607.5318886615864 817.2770048710927Q1605.2968466346335 812.4234216526247 1601.2673065517388 808.8004724007449Q1597.2377664688443 805.177523148865 1591.8413821364522 803.2129404478028Q1586.4449978040602 801.2483577467406 1580.0302405891312 801.2483577467406Q1573.615483374202 801.2483577467406 1568.1664335122928 803.2129404478028Q1562.7173836503837 805.177523148865 1558.687843567489 808.8004724007449Q1554.6583034845944 812.4234216526247 1552.4232614576413 817.2770048710927Q1550.1882194306884 822.1305880895605 1550.1882194306884 828.0Q1550.1882194306884 833.7695351098826 1552.4232614576413 838.6516209058678Q1554.6583034845944 843.5337067018531 1558.687843567489 847.178091776494Q1562.7173836503837 850.822476851135 1568.1664335122928 852.7870595521972Q1573.615483374202 854.7516422532594 1580.0302405891312 854.7516422532594ZM1682.6511879822972 867.0754172989377Q1665.2809909811626 867.0754172989377 1655.4466392338422 858.2914285714285Q1645.6122874865216 849.5074398439193 1645.6122874865216 832.839854448608V790.0H1661.3117684142217V832.3634511164101Q1661.3117684142217 844.0741965253476 1666.926636348152 849.4129193893035Q1672.5415042820823 854.7516422532594 1682.7878049752112 854.7516422532594Q1693.0497486352797 854.7516422532594 1698.6567950857402 849.4129193893035Q1704.2638415362005 844.0741965253476 1704.2638415362005 832.3634511164101V790.0H1719.6900884780728V832.839854448608Q1719.6900884780728 849.5074398439193 1709.8557367307521 858.2914285714285Q1700.0213849834317 867.0754172989377 1682.6511879822972 867.0754172989377ZM1745.7866381358724 866.0V790.0H1807.563677959803V801.857668700257H1761.423547195813V854.142331299743H1809.2416713564994V866.0ZM1760.2252801934678 833.1880220494875V821.6317314421975H1802.3930807767995V833.1880220494875ZM1894.4304034757783 867.0754172989377Q1884.5220066033035 867.0754172989377 1875.4447849457067 864.5258598371063Q1866.36756328811 861.9763023752748 1861.0092505018285 857.9348233253847L1866.516689409658 847.0121798643585Q1871.6174111770517 850.6334124059335 1879.1099793039716 853.0060735189372Q1886.6025474308913 855.3787346319408 1894.4616894096582 855.3787346319408Q1901.1027517095954 855.3787346319408 1905.199707690153 854.0866393112632Q1909.2966636707104 852.7945439905856 1911.22807837675 850.5482357313183Q1913.1594930827896 848.301927472051 1913.1594930827896 845.4865547675823Q1913.1594930827896 842.0057142857142 1910.4083764192667 839.9133724567216Q1907.6572597557438 837.8210306277291 1903.2203282120545 836.5340838004397Q1898.7833966683652 835.2471369731504 1893.4021373672933 834.1824814963923Q1888.0208780662215 833.117826019634 1882.6317972816798 831.6450921309342Q1877.2427164971382 830.1723582422346 1872.805784953449 827.8170137189929Q1868.3688534097594 825.4616691957511 1865.6177367462365 821.579305069524Q1862.8666200827136 817.6969409432969 1862.8666200827136 811.6169409432969Q1862.8666200827136 805.4105880895605 1866.5448546175262 800.2637422191942Q1870.223089152339 795.1168963488278 1877.7823988565628 792.020739524945Q1885.3417085607866 788.9245827010623 1896.932268539503 788.9245827010623Q1904.573444852351 788.9245827010623 1912.0780041722855 790.6476863522344Q1919.5825634922198 792.3707900034066 1925.1828243304494 795.6419720665201L1920.1749244934558 806.6451085441764Q1914.5162614970116 803.5386547335171 1908.49102464872 802.0799600507881Q1902.4657878004284 800.6212653680592 1896.795651546589 800.6212653680592Q1890.3652513647203 800.6212653680592 1886.260473900693 802.0289517202937Q1882.1556964366653 803.436638072528 1880.2847687436126 805.7512712520518Q1878.41384105056 808.0659044315754 1878.41384105056 810.9758093586448Q1878.41384105056 814.4426106345421 1881.164957714083 816.5279328605493Q1883.9160743776058 818.6132550865566 1888.3530059212953 819.8459161995602Q1892.7899374649846 821.0785773125639 1898.1790182495263 822.1834792976372Q1903.568099034068 823.2883812827104 1908.9493583351398 824.7138490601096Q1914.3306176362116 826.1393168375089 1918.767549179901 828.4473952494503Q1923.2044807235902 830.7554736613918 1925.9555973871131 834.6308181846335Q1928.706714050636 838.5061627078753 1928.706714050636 844.4775912793039Q1928.706714050636 850.5753727044687 1924.9758139863063 855.7222185748351Q1921.2449139219766 860.8690644452015 1913.6407601717056 863.9722408720696Q1906.0366064214345 867.0754172989377 1894.4304034757783 867.0754172989377ZM1948.3207290449634 866.0V790.0H1964.0202099726635V866.0ZM2030.486596272696 867.0754172989377Q2020.6480424261638 867.0754172989377 2012.2758356540603 864.1439887275092Q2003.903628881957 861.2125601560806 1997.755333152919 855.9328066643957Q1991.6070374238811 850.6530531727107 1988.1963002461987 843.5437354547282Q1984.7855630685162 836.4344177367457 1984.7855630685162 828.0Q1984.7855630685162 819.5515430572837 1988.1963002461987 812.4492449422864Q1991.6070374238811 805.3469468272893 1997.7687305244629 800.0535527799941Q2003.9304236250446 794.760158732699 2012.266318900481 791.8423707168806Q2020.6022141759174 788.9245827010623 2030.4636821475729 788.9245827010623Q2040.340793086168 788.9245827010623 2048.6386072975783 791.8255579390355Q2056.936421508989 794.7265331770088 2063.07570866061 799.9894738908488Q2069.2149958122304 805.2524146046886 2072.6257329899126 812.387335604348Q2076.0364701675953 819.5222566040073 2076.0364701675953 828.00945322226Q2076.0364701675953 836.4826106345421 2072.6257329899126 843.6150980149267Q2069.2149958122304 850.7475853953114 2063.07570866061 856.0105261091512Q2056.936421508989 861.2734668229912 2048.6386072975783 864.1744420609645Q2040.340793086168 867.0754172989377 2030.486596272696 867.0754172989377ZM2058.1667340956246 882.6647728469233Q2053.6083105903417 882.6647728469233 2049.47538103074 881.7278764980954Q2045.342451471139 880.7909801492676 2041.248629328887 878.6860053884984Q2037.1548071866353 876.5810306277291 2032.7955725420256 873.1572884085349Q2028.4363378974158 869.7335461893407 2023.2886872292027 864.6793614319779L2039.9559603646949 860.8119779505125Q2043.3859922832426 864.8291208076554 2046.4431957856257 867.2841460468861Q2049.500399288009 869.7391712861169 2052.4444502478877 870.7968071598898Q2055.3885012077667 871.8544430336626 2058.452009986545 871.8544430336626Q2066.8528815797254 871.8544430336626 2073.0340301617957 865.7398098541389L2080.2121589184717 873.5691090396705Q2071.771093324625 882.6647728469233 2058.1667340956246 882.6647728469233ZM2030.4636821475729 854.7516422532594Q2036.878439362502 854.7516422532594 2042.274823694894 852.7870595521972Q2047.671208027286 850.822476851135 2051.700748110181 847.178091776494Q2055.7302881930755 843.5337067018531 2057.9653302200286 838.6516209058678Q2060.2003722469813 833.7695351098826 2060.2003722469813 828.0Q2060.2003722469813 822.1305880895605 2057.9653302200286 817.2770048710927Q2055.7302881930755 812.4234216526247 2051.700748110181 808.8004724007449Q2047.671208027286 805.177523148865 2042.274823694894 803.2129404478028Q2036.878439362502 801.2483577467406 2030.4636821475729 801.2483577467406Q2024.0489249326438 801.2483577467406 2018.5998750707345 803.2129404478028Q2013.1508252088254 805.177523148865 2009.1212851259306 808.8004724007449Q2005.091745043036 812.4234216526247 2002.856703016083 817.2770048710927Q2000.62166098913 822.1305880895605 2000.62166098913 828.0Q2000.62166098913 833.7695351098826 2002.856703016083 838.6516209058678Q2005.091745043036 843.5337067018531 2009.1212851259306 847.178091776494Q2013.1508252088254 850.822476851135 2018.5998750707345 852.7870595521972Q2024.0489249326438 854.7516422532594 2030.4636821475729 854.7516422532594ZM2133.0846295407387 867.0754172989377Q2115.7144325396043 867.0754172989377 2105.8800807922835 858.2914285714285Q2096.045729044963 849.5074398439193 2096.045729044963 832.839854448608V790.0H2111.7452099726634V832.3634511164101Q2111.7452099726634 844.0741965253476 2117.3600779065937 849.4129193893035Q2122.974945840524 854.7516422532594 2133.2212465336524 854.7516422532594Q2143.483190193721 854.7516422532594 2149.0902366441815 849.4129193893035Q2154.697283094642 844.0741965253476 2154.697283094642 832.3634511164101V790.0H2170.1235300365142V832.839854448608Q2170.1235300365142 849.5074398439193 2160.289178289194 858.2914285714285Q2150.4548265418734 867.0754172989377 2133.0846295407387 867.0754172989377ZM2196.220079694314 866.0V790.0H2257.9971195182443V801.857668700257H2211.8569887542544V854.142331299743H2259.675112914941V866.0ZM2210.6587217519095 833.1880220494875V821.6317314421975H2252.826522335241V833.1880220494875ZM2281.272677096911 866.0V790.0H2296.972158024611V866.0ZM2323.863391382625 866.0V790.0H2358.471338101525Q2375.420210866523 790.0 2385.05537375317 797.1886442042675Q2394.6905366398173 804.3772884085349 2394.6905366398173 817.0558093586449Q2394.6905366398173 825.3774339599269 2390.3412083334497 831.3979997522529Q2385.9918800270825 837.418565544579 2377.9215579946276 840.6424814963922Q2369.851235962173 843.8663974482054 2358.6277677709236 843.8663974482054H2332.548476770898L2339.562872310325 837.4943866712086V866.0ZM2379.1860748632457 866.0 2357.7465560415085 838.4088179368864H2374.613018037674L2396.1891538523255 866.0ZM2339.562872310325 838.9937926976557 2332.548476770898 832.1977931931498H2357.971799030689Q2368.323430782852 832.1977931931498 2373.588934751028 828.2021739803661Q2378.8544387192037 824.2065547675822 2378.8544387192037 817.0558093586449Q2378.8544387192037 809.8105317271066 2373.588934751028 805.8621786256233Q2368.323430782852 801.9138255241398 2357.971799030689 801.9138255241398H2332.548476770898L2339.562872310325 795.0232937970333ZM2404.257439801689 866.0 2442.328802340083 790.0H2457.8603803409896L2496.0370739384175 866.0H2479.5804629209933L2446.8684490401206 797.5279210925645H2453.1528307141584L2420.440816833285 866.0ZM2421.850808049526 848.4058034746524 2426.0546488959767 837.3221739803661H2471.7494730378007L2476.058644943285 848.4058034746524ZM2574.496117761492 867.0754172989377Q2564.587720889017 867.0754172989377 2555.51049923142 864.5258598371063Q2546.4332775738235 861.9763023752748 2541.074964787542 857.9348233253847L2546.582403695372 847.0121798643585Q2551.6831254627655 850.6334124059335 2559.175693589685 853.0060735189372Q2566.668261716605 855.3787346319408 2574.5274036953715 855.3787346319408Q2581.168465995309 855.3787346319408 2585.265421975866 854.0866393112632Q2589.3623779564236 852.7945439905856 2591.2937926624636 850.5482357313183Q2593.225207368503 848.301927472051 2593.225207368503 845.4865547675823Q2593.225207368503 842.0057142857142 2590.47409070498 839.9133724567216Q2587.7229740414573 837.8210306277291 2583.286042497768 836.5340838004397Q2578.8491109540787 835.2471369731504 2573.4678516530066 834.1824814963923Q2568.086592351935 833.117826019634 2562.697511567393 831.6450921309342Q2557.3084307828517 830.1723582422346 2552.8714992391624 827.8170137189929Q2548.434567695473 825.4616691957511 2545.6834510319504 821.579305069524Q2542.9323343684273 817.6969409432969 2542.9323343684273 811.6169409432969Q2542.9323343684273 805.4105880895605 2546.61056890324 800.2637422191942Q2550.2888034380526 795.1168963488278 2557.8481131422764 792.020739524945Q2565.4074228465 788.9245827010623 2576.9979828252162 788.9245827010623Q2584.6391591380648 788.9245827010623 2592.143718457999 790.6476863522344Q2599.6482777779333 792.3707900034066 2605.248538616163 795.6419720665201L2600.2406387791693 806.6451085441764Q2594.581975782725 803.5386547335171 2588.5567389344333 802.0799600507881Q2582.5315020861417 800.6212653680592 2576.8613658323025 800.6212653680592Q2570.430965650434 800.6212653680592 2566.3261881864064 802.0289517202937Q2562.221410722379 803.436638072528 2560.3504830293264 805.7512712520518Q2558.4795553362737 808.0659044315754 2558.4795553362737 810.9758093586448Q2558.4795553362737 814.4426106345421 2561.230671999797 816.5279328605493Q2563.9817886633195 818.6132550865566 2568.418720207009 819.8459161995602Q2572.855651750698 821.0785773125639 2578.2447325352396 822.1834792976372Q2583.6338133197814 823.2883812827104 2589.015072620853 824.7138490601096Q2594.396331921925 826.1393168375089 2598.8332634656144 828.4473952494503Q2603.2701950093037 830.7554736613918 2606.0213116728264 834.6308181846335Q2608.7724283363495 838.5061627078753 2608.7724283363495 844.4775912793039Q2608.7724283363495 850.5753727044687 2605.0415282720196 855.7222185748351Q2601.31062820769 860.8690644452015 2593.706474457419 863.9722408720696Q2586.102320707148 867.0754172989377 2574.496117761492 867.0754172989377ZM2628.3864433306767 866.0V790.0H2663.150819718975Q2674.3742879102247 790.0 2682.4446099426796 793.237955157784Q2690.514931975134 796.4759103155678 2694.8642602815016 802.5577814251649Q2699.213588587869 808.639652534762 2699.213588587869 817.0558093586449Q2699.213588587869 825.3774339599269 2694.8642602815016 831.4522854665386Q2690.514931975134 837.5271369731504 2682.4446099426796 840.7721117339197Q2674.3742879102247 844.0170864946889 2663.150819718975 844.0170864946889H2637.0715287189496L2644.0859242583765 837.4943866712086V866.0ZM2644.0859242583765 838.9937926976557 2637.0715287189496 832.1032609705491H2662.4948509787405Q2672.8464827309035 832.1032609705491 2678.1119866990794 828.1549078690657Q2683.377490667255 824.2065547675822 2683.377490667255 817.0558093586449Q2683.377490667255 809.8105317271066 2678.1119866990794 805.8621786256233Q2672.8464827309035 801.9138255241398 2662.4948509787405 801.9138255241398H2637.0715287189496L2644.0859242583765 795.0232937970333ZM2759.796560613308 867.0754172989377Q2749.9501852833055 867.0754172989377 2741.577978511202 864.1439887275092Q2733.205771739099 861.2125601560806 2727.057476010061 855.9328066643957Q2720.909180281023 850.6530531727107 2717.498443103341 843.5441365748987Q2714.087705925658 836.4352199770868 2714.087705925658 827.9933815171853Q2714.087705925658 819.5515430572837 2717.498494901244 812.4522533435659Q2720.9092838768306 805.3529636298482 2727.070925179509 800.0565611812735Q2733.2325664821865 794.760158732699 2741.5673336590453 791.8423707168806Q2749.9021008359045 788.9245827010623 2759.7658250047148 788.9245827010623Q2769.64293594331 788.9245827010623 2777.9407501547203 791.8255579390355Q2786.238564366131 794.7265331770088 2792.3777997198476 799.9924822921282Q2798.517035073565 805.2584314072475 2801.9278240491512 812.3903440056274Q2805.3386130247372 819.5222566040073 2805.3386130247372 828.0028347394453Q2805.3386130247372 836.4834128748834 2801.9278758470546 843.6154991350974Q2798.5171386693723 850.7475853953114 2792.377851517752 856.0105261091512Q2786.238564366131 861.2734668229912 2777.9407501547203 864.1744420609645Q2769.64293594331 867.0754172989377 2759.796560613308 867.0754172989377ZM2759.765124573359 854.7516422532594Q2766.180582219644 854.7516422532594 2771.584768852705 852.7729802850014Q2776.9889554857664 850.7943183167433 2781.0040640405005 847.183887658573Q2785.019172595234 843.5734570004026 2787.2608438496786 838.6928964259566Q2789.502515104123 833.8123358515107 2789.502515104123 827.9714619705356Q2789.502515104123 822.1305880895605 2787.272678800132 817.2866837698023Q2785.0428424961406 812.4427794500441 2781.0226931291763 808.8271093699211Q2777.0025437622126 805.2114392897981 2771.5922634222834 803.2298985182694Q2766.1819830823547 801.2483577467406 2759.7665254360704 801.2483577467406Q2753.3510677897857 801.2483577467406 2747.915628120898 803.2329645146591Q2742.4801884520098 805.2175712825776 2738.4418921610177 808.8388214761301Q2734.4035958700256 812.4600716696824 2732.163699858149 817.3113957007039Q2729.923803846272 822.1627197317254 2729.923803846272 827.968799709782Q2729.923803846272 833.7748796878387 2732.158845873225 838.6554402622846Q2734.393887900178 843.5360008367306 2738.4234279830725 847.1792388439328Q2742.4529680659675 850.822476851135 2747.901317496521 852.7870595521972Q2753.349666927075 854.7516422532594 2759.765124573359 854.7516422532594ZM2826.0737160579492 866.0V790.0H2860.681662776849Q2877.630535541847 790.0 2887.265698428494 797.1886442042675Q2896.9008613151414 804.3772884085349 2896.9008613151414 817.0558093586449Q2896.9008613151414 825.3774339599269 2892.5515330087737 831.3979997522529Q2888.2022047024066 837.418565544579 2880.1318826699517 840.6424814963922Q2872.061560637497 843.8663974482054 2860.8380924462476 843.8663974482054H2834.758801446222L2841.773196985649 837.4943866712086V866.0ZM2881.3963995385698 866.0 2859.9568807168325 838.4088179368864H2876.823342712998L2898.3994785276495 866.0ZM2841.773196985649 838.9937926976557 2834.758801446222 832.1977931931498H2860.182123706013Q2870.533755458176 832.1977931931498 2875.799259426352 828.2021739803661Q2881.0647633945277 824.2065547675822 2881.0647633945277 817.0558093586449Q2881.0647633945277 809.8105317271066 2875.799259426352 805.8621786256233Q2870.533755458176 801.9138255241398 2860.182123706013 801.9138255241398H2834.758801446222L2841.773196985649 795.0232937970333ZM2935.6298082846038 866.0V801.9278647301105H2907.564870129869V790.0H2979.394227367039V801.9278647301105H2951.329289212304V866.0ZM3021.534429449803 867.0754172989377Q3011.6260325773283 867.0754172989377 3002.5488109197313 864.5258598371063Q2993.471589262135 861.9763023752748 2988.113276475853 857.9348233253847L2993.620715383683 847.0121798643585Q2998.7214371510768 850.6334124059335 3006.2140052779964 853.0060735189372Q3013.706573404916 855.3787346319408 3021.565715383683 855.3787346319408Q3028.20677768362 855.3787346319408 3032.3037336641773 854.0866393112632Q3036.400689644735 852.7945439905856 3038.332104350775 850.5482357313183Q3040.2635190568144 848.301927472051 3040.2635190568144 845.4865547675823Q3040.2635190568144 842.0057142857142 3037.5124023932913 839.9133724567216Q3034.7612857297686 837.8210306277291 3030.3243541860793 836.5340838004397Q3025.88742264239 835.2471369731504 3020.506163341318 834.1824814963923Q3015.1249040402463 833.117826019634 3009.7358232557044 831.6450921309342Q3004.346742471163 830.1723582422346 2999.9098109274737 827.8170137189929Q2995.4728793837844 825.4616691957511 2992.7217627202617 821.579305069524Q2989.9706460567386 817.6969409432969 2989.9706460567386 811.6169409432969Q2989.9706460567386 805.4105880895605 2993.6488805915515 800.2637422191942Q2997.327115126364 795.1168963488278 3004.8864248305877 792.020739524945Q3012.4457345348114 788.9245827010623 3024.0362945135275 788.9245827010623Q3031.677470826376 788.9245827010623 3039.1820301463104 790.6476863522344Q3046.6865894662446 792.3707900034066 3052.2868503044742 795.6419720665201L3047.2789504674806 806.6451085441764Q3041.620287471036 803.5386547335171 3035.5950506227446 802.0799600507881Q3029.569813774453 800.6212653680592 3023.8996775206137 800.6212653680592Q3017.469277338745 800.6212653680592 3013.3644998747177 802.0289517202937Q3009.2597224106903 803.436638072528 3007.3887947176377 805.7512712520518Q3005.517867024585 808.0659044315754 3005.517867024585 810.9758093586448Q3005.517867024585 814.4426106345421 3008.268983688108 816.5279328605493Q3011.020100351631 818.6132550865566 3015.45703189532 819.8459161995602Q3019.8939634390094 821.0785773125639 3025.283044223551 822.1834792976372Q3030.6721250080927 823.2883812827104 3036.0533843091644 824.7138490601096Q3041.4346436102364 826.1393168375089 3045.8715751539257 828.4473952494503Q3050.308506697615 830.7554736613918 3053.0596233611377 834.6308181846335Q3055.810740024661 838.5061627078753 3055.810740024661 844.4775912793039Q3055.810740024661 850.5753727044687 3052.079839960331 855.7222185748351Q3048.3489398960014 860.8690644452015 3040.7447861457304 863.9722408720696Q3033.1406323954593 867.0754172989377 3021.534429449803 867.0754172989377Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4ZM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a class="nav-logo" href="index.html" aria-label="HSS — Henrique Siqueira Sports, início"><svg viewBox="0 0 3080 1000" role="img" aria-label="HSS Henrique Siqueira Sports"><use href="#hss-logo"/></svg></a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="index.html#comecar">Como começar</a></li>
+        <li><a href="index.html#metodologia">Metodologia</a></li>
+        <li><a href="index.html#treinador">Head Coach</a></li>
+        <li><a href="index.html#locais">Locais</a></li>
+        <li><a href="index.html#planos">Planos</a></li>
+        <li><a href="index.html#provas">Provas</a></li>
+        <li><a href="index.html#faq">Dúvidas</a></li>
+        <li><a href="index.html#contato">Contato</a></li>
+        <li class="li-aluno"><a href="aluno.html">Área do aluno</a></li>
+      </ul>
+    </nav>
+    <div class="nav-ctas">
+      <a class="btn btn-ghost" href="aluno.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Área do aluno</a>
+      <a class="btn btn-primary" href="https://wa.me/5561982161773?text=Ol%C3%A1%2C%20Henrique%21%20Vi%20o%20site%20da%20HSS%20e%20quero%20saber%20mais%20sobre%20a%20assessoria." target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>WhatsApp</a>
+    </div>
+    <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main>
+  <section class="page-hero" aria-labelledby="pt-title">
+    <div class="hero-art" aria-hidden="true" style="opacity:.5">
+      <div class="band" style="right:10%;width:160px;background:rgba(51,83,178,.55)"></div>
+      <div class="band" style="right:3%;width:8px;background:rgba(143,169,242,.6)"></div>
+    </div>
+    <div class="wrap" style="position:relative">
+      <p class="eyebrow" style="color:#8FA9F2">Guia do iniciante</p>
+      <h1 id="pt-title">Seu primeiro triathlon começa aqui.</h1>
+      <p class="lead">Nadar, pedalar e correr em sequência parece muito. Com um plano feito para você, a largada fica bem mais perto do que parece.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="index.html#quiz">Qual plano é para mim?</a>
+        <a class="btn btn-ghost" href="https://wa.me/5561982161773?text=Ol%C3%A1%2C%20Henrique%21%20Vi%20o%20guia%20do%20primeiro%20triathlon%20no%20site%20da%20HSS%20e%20quero%20fazer%20a%20minha%20primeira%20prova." target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>Falar com o Henrique</a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="dist-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">As distâncias</p>
+        <h2 id="dist-title">Comece pelo sprint.</h2>
+        <p>É a porta de entrada mais comum: curto o bastante para o primeiro, completo o bastante para viver a experiência inteira.</p>
+      </div>
+      <div class="dist">
+        <div class="first"><span class="lbl">Primeira prova</span><h3>Sprint</h3><dl><dt>Natação</dt><dd>750 m</dd><dt>Ciclismo</dt><dd>20 km</dd><dt>Corrida</dt><dd>5 km</dd></dl></div>
+        <div><h3>Olímpico</h3><dl><dt>Natação</dt><dd>1,5 km</dd><dt>Ciclismo</dt><dd>40 km</dd><dt>Corrida</dt><dd>10 km</dd></dl></div>
+        <div><h3>70.3</h3><dl><dt>Natação</dt><dd>1,9 km</dd><dt>Ciclismo</dt><dd>90 km</dd><dt>Corrida</dt><dd>21,1 km</dd></dl></div>
+        <div><h3>Ironman</h3><dl><dt>Natação</dt><dd>3,8 km</dd><dt>Ciclismo</dt><dd>180 km</dd><dt>Corrida</dt><dd>42,2 km</dd></dl></div>
+      </div>
+      <p class="note">Há também provas mais curtas, como o super sprint, com distâncias que mudam de uma prova para outra.</p>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="kit-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Equipamento</p>
+        <h2 id="kit-title">Você precisa de menos do que imagina.</h2>
+      </div>
+      <div class="kit">
+        <div>
+          <h3>O essencial</h3>
+          <ul class="list">
+            <li><svg class="i"><use href="#i-check"/></svg>Óculos de natação e touca</li>
+            <li><svg class="i"><use href="#i-check"/></svg>Uma bike em boas condições, revisada</li>
+            <li><svg class="i"><use href="#i-check"/></svg>Capacete, obrigatório em qualquer prova</li>
+            <li><svg class="i"><use href="#i-check"/></svg>Tênis de corrida que você já usa</li>
+            <li><svg class="i"><use href="#i-check"/></svg>Uma roupa para as três etapas, como um macaquinho de triathlon</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Pode esperar</h3>
+          <ul class="list">
+            <li><svg class="i"><use href="#i-check"/></svg>Bike de triathlon ou contrarrelógio</li>
+            <li><svg class="i"><use href="#i-check"/></svg>Roupa de neoprene</li>
+            <li><svg class="i"><use href="#i-check"/></svg>Sapatilha e pedal de encaixe</li>
+            <li><svg class="i"><use href="#i-check"/></svg>Ciclocomputador e medidor de potência</li>
+          </ul>
+        </div>
+      </div>
+      <p class="note">Confira sempre o regulamento da prova: algumas têm regras próprias sobre bike, roupa e fones de ouvido.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="cam-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Com a HSS</p>
+        <h2 id="cam-title">Do primeiro treino à linha de chegada.</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="n">1</span><h3>Avaliação</h3><p>A avaliação de lactato mostra seus limites reais e define as zonas do seu treino.</p></div>
+        <div class="step"><span class="n">2</span><h3>Planilha semanal</h3><p>Toda segunda chega a sua semana, ajustada pela sua rotina e pela variabilidade da frequência cardíaca.</p></div>
+        <div class="step"><span class="n">3</span><h3>Natação e transições</h3><p>Natação online ou presencial com a equipe parceira, e simulados para treinar as trocas de modalidade.</p></div>
+        <div class="step"><span class="n">4</span><h3>Sua prova</h3><p>Você escolhe a prova no calendário e o planejamento é montado para chegar inteiro nela.</p></div>
+      </div>
+      <div class="ctas" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:36px">
+        <a class="btn btn-primary" href="index.html#provas">Ver próximas provas</a>
+        <a class="btn btn-outline" href="calculadora.html">Calcular meu ritmo</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" aria-labelledby="ptf-title" style="padding:72px 0">
+    <div class="wrap" style="position:relative">
+      <h2 id="ptf-title" style="font-size:clamp(26px,3vw,40px)">Pronto para a sua primeira largada?</h2>
+      <p>Conte seu momento e seu objetivo. O Henrique monta o caminho com você.</p>
+      <div class="ctas"><a class="btn btn-primary" href="https://wa.me/5561982161773?text=Ol%C3%A1%2C%20Henrique%21%20Vi%20o%20guia%20do%20primeiro%20triathlon%20no%20site%20da%20HSS%20e%20quero%20fazer%20a%20minha%20primeira%20prova." target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>Quero fazer meu primeiro triathlon</a></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <svg viewBox="0 0 3080 1000" role="img" aria-label="HSS Henrique Siqueira Sports"><use href="#hss-logo"/></svg>
+    <span>© HSS — Henrique Siqueira Sports · Brasília/DF</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5561982161773?text=Ol%C3%A1%2C%20Henrique%21%20Vi%20o%20site%20da%20HSS%20e%20quero%20saber%20mais%20sobre%20a%20assessoria." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp"><svg><use href="#i-wa"/></svg></a>
+<script>
+(function () {
+  var nav = document.querySelector('.nav'), mb = document.querySelector('.menu-btn');
+  mb.addEventListener('click', function () { var o = nav.classList.toggle('open'); mb.setAttribute('aria-expanded', String(o)); });
+})();
+</script>
+</body>
+</html>

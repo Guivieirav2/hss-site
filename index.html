@@ -46,7 +46,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(14,22,54,.92);backdrop-f
 .nav ul a:hover{color:#fff}
 .nav-ctas{display:flex;gap:10px}.li-aluno{display:none}
 .nav ul{gap:22px}
-.nav ul li:nth-child(4),.nav ul li:nth-child(7){display:none}
+.nav ul li:nth-child(4),.nav ul li:nth-child(7),.nav ul li:nth-child(8){display:none}
 @media (max-width:1100px){.nav ul{display:none}.nav-ctas{display:none}.nav.open .nav ul li,.nav.open nav ul li{display:list-item}.li-aluno{display:list-item}}
 @media (max-width:920px){.hero-icon{display:none}}
 
@@ -256,6 +256,91 @@ footer svg{height:30px;width:auto;color:#fff}
 .socials{display:flex;gap:10px;margin-top:8px}
 .socials a{width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;color:#fff}
 .socials a:hover{background:rgba(255,255,255,.08)}
+
+html{scroll-padding-top:88px}
+.ph-water{color:rgba(255,255,255,.55)}.ph-water svg{width:38%;height:auto}
+/* atalhos para iniciantes */
+.starter{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media (max-width:760px){.starter{grid-template-columns:minmax(0,1fr)}}
+.starter a{display:flex;gap:20px;align-items:center;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:border-color .15s,transform .15s}
+.starter a:hover{border-color:var(--blue);transform:translateY(-2px)}
+.starter h3{font-size:19px;font-weight:700;margin-bottom:4px}
+.starter p{color:var(--muted);font-size:15px}
+.starter .go{margin-left:auto;color:var(--blue);font-weight:700;font-size:22px}
+/* questionário */
+.quiz{background:#fff;border:2px solid var(--blue);border-radius:20px;padding:28px;margin-bottom:40px}
+.quiz-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline;margin-bottom:20px}
+.quiz-head h3{font-size:22px;font-weight:800}
+.quiz-head p{color:var(--muted);font-size:15px}
+.quiz fieldset{border:0;padding:0;margin:0 0 20px;min-width:0}
+.quiz legend{font-family:Montserrat,sans-serif;font-weight:700;font-size:16px;margin-bottom:10px;padding:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt span{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #C9D0E0;font-size:15px;font-weight:500;cursor:pointer;background:#fff}
+.opt span:hover{border-color:var(--blue)}
+.opt input:checked+span{background:var(--blue);border-color:var(--blue);color:#fff}
+.opt input:focus-visible+span{outline:3px solid #8FA9F2;outline-offset:2px}
+.quiz-result{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#EAEFFC;border-radius:14px;padding:20px 22px}
+.quiz-result[hidden]{display:none}
+.quiz-result p{font-size:16px;color:var(--navy-2)}
+.quiz-result b{font-family:Montserrat,sans-serif;font-size:19px;display:block;color:var(--ink)}
+.quiz-result .acts{display:flex;gap:10px;flex-wrap:wrap}
+.plan.picked{outline:3px solid #8FA9F2;outline-offset:4px}
+/* calendário */
+.races{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media (max-width:960px){.races{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.races{grid-template-columns:minmax(0,1fr)}}
+.race{display:flex;gap:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.race .dt{flex:none;width:64px;height:72px;border-radius:14px;background:var(--navy);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.race .dt b{font-family:Montserrat,sans-serif;font-size:26px;font-weight:800}
+.race .dt span{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8FA9F2;margin-top:6px}
+.race .inf{display:flex;flex-direction:column;gap:4px;min-width:0}
+.race h3{font-size:17px;font-weight:700;line-height:1.25}
+.race p{font-size:14px;color:var(--muted)}
+.race a{margin-top:6px;font-size:14px;font-weight:600;color:var(--blue);text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.race a:hover{text-decoration:underline}
+.race.soon{border-color:var(--blue)}
+.race .tag-soon{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:#EAEFFC;color:var(--blue);padding:3px 8px;border-radius:999px}
+/* páginas internas */
+.page-hero{background:var(--navy);color:#fff;padding:80px 0 72px;position:relative;overflow:hidden}
+.page-hero h1{font-size:clamp(36px,5vw,58px);font-weight:800;margin:14px 0 16px;max-width:900px}
+.page-hero p.lead{color:#C9D2EE;font-size:18px;max-width:680px}
+.page-hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.dist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media (max-width:960px){.dist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.dist{grid-template-columns:minmax(0,1fr)}}
+.dist div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.dist div.first{border:2px solid var(--blue)}
+.dist h3{font-size:20px;font-weight:800;margin-bottom:12px}
+.dist dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:15px}
+.dist dt{color:var(--muted)}.dist dd{margin:0;font-weight:600;text-align:right}
+.dist .lbl{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--blue);color:#fff;padding:3px 8px;border-radius:999px;margin-bottom:10px}
+.kit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media (max-width:760px){.kit{grid-template-columns:minmax(0,1fr)}}
+.kit > div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.kit h3{font-size:20px;font-weight:800;margin-bottom:14px}
+/* calculadora */
+.calc{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:start}
+@media (max-width:900px){.calc{grid-template-columns:minmax(0,1fr)}}
+.calc form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;display:grid;gap:18px}
+.calc label{font-size:14px;font-weight:600;display:grid;gap:6px}
+.calc select,.calc input{width:100%;min-width:0;font:16px Inter,sans-serif;padding:12px 14px;border-radius:12px;border:1px solid #CBD1DE;min-height:48px;background:#fff;color:var(--ink)}
+.calc select:focus,.calc input:focus{outline:2px solid var(--blue);border-color:var(--blue)}
+.time{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.calc .btn{justify-content:center}
+.calc .err{color:#B42318;font-size:14px;min-height:20px}
+.res{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
+.res .pace{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:20px}
+.res .pace b{display:block;font-family:Montserrat,sans-serif;font-size:34px;font-weight:800;color:var(--blue);line-height:1.1}
+.res .pace span{font-size:14px;color:var(--muted)}
+.res table{width:100%;border-collapse:collapse;font-size:15px}
+.res th{text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:8px 0;border-bottom:1px solid var(--line)}
+.res td{padding:12px 0;border-bottom:1px solid var(--line)}
+.res td:last-child,.res th:last-child{text-align:right}
+.res h3{font-size:17px;font-weight:700;margin:24px 0 4px}
+.res .small{font-size:13px;color:var(--muted);margin-top:14px}
+.res .empty{color:var(--muted)}
 </style>
 </head>
 <body>
@@ -280,6 +365,7 @@ footer svg{height:30px;width:auto;color:#fff}
         <li><a href="#treinador">Head Coach</a></li>
         <li><a href="#locais">Locais</a></li>
         <li><a href="#planos">Planos</a></li>
+        <li><a href="#provas">Provas</a></li>
         <li><a href="#faq">Dúvidas</a></li>
         <li><a href="#contato">Contato</a></li>
         <li class="li-aluno"><a href="aluno.html">Área do aluno</a></li>
@@ -338,6 +424,22 @@ footer svg{height:30px;width:auto;color:#fff}
         <div class="step"><span class="n">3</span><h3>Planejamento</h3><p>O Head Coach monta seu plano para performance em prova ou para saúde e qualidade de vida.</p></div>
         <div class="step"><span class="n">4</span><h3>Planilha e ajustes</h3><p>Toda segunda você recebe a semana de treinos, ajustada pela VFC e pelos seus feedbacks.</p></div>
       </div>
+    </div>
+  </section>
+
+
+  <section style="padding:0 0 72px" class="alt" aria-label="Ferramentas para começar">
+    <div class="wrap starter">
+      <a href="primeiro-triathlon.html">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4a1 1 0 0 1 1-1h13l-3 5 3 5H5"/></svg></div>
+        <div><h3>Nunca fez um triathlon?</h3><p>Distâncias, equipamento e o caminho até a largada.</p></div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a href="calculadora.html">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg></div>
+        <div><h3>Calculadora de prova</h3><p>Descubra seu ritmo e o tempo estimado em outras distâncias.</p></div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
     </div>
   </section>
 
@@ -463,22 +565,22 @@ footer svg{height:30px;width:auto;color:#fff}
       <div class="places">
         <article class="loc">
           <img class="ph" src="hss-hero.jpg" alt="Henrique Siqueira comemorando na chegada de uma prova" loading="lazy" style="object-position:50% 30%">
-          <div class="bd"><span class="kind">Corrida</span><h3>[LOCAL DO TREINO DE CORRIDA]</h3><p>[Dias e horários]</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Bras%C3%ADlia%20DF" target="_blank" rel="noopener">Ver no mapa →</a></div>
+          <div class="bd"><span class="kind">Corrida</span><h3>Treinos de corrida</h3><p>Com o Head Coach presente em todas as sessões. Local e horário chegam na sua planilha da semana.</p></div>
         </article>
         <article class="loc">
           <img class="ph" src="hss-tt.jpg" alt="Atleta da HSS em posição aerodinâmica numa bike de contrarrelógio" loading="lazy" style="object-position:55% 55%">
-          <div class="bd"><span class="kind">Ciclismo</span><h3>[LOCAL DO TREINO DE CICLISMO]</h3><p>[Dias e horários]</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Bras%C3%ADlia%20DF" target="_blank" rel="noopener">Ver no mapa →</a></div>
+          <div class="bd"><span class="kind">Ciclismo</span><h3>Treinos de ciclismo</h3><p>Pedais acompanhados pelo Head Coach, com local e horário na sua planilha da semana.</p></div>
         </article>
         <article class="loc">
           <img class="ph" src="hss-piscina.jpg" alt="Treino de natação em piscina de raias" loading="lazy">
           <div class="bd"><span class="kind">Natação · piscina</span><h3>Clube AABR</h3><p>Setor de Clubes Sul · HSS/WQL Swim Team</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=AABR%20Setor%20de%20Clubes%20Sul%20Bras%C3%ADlia" target="_blank" rel="noopener">Ver no mapa →</a></div>
         </article>
         <article class="loc">
-          <div class="ph">[FOTO DAS ÁGUAS ABERTAS]</div>
+          <div class="ph ph-water" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 9c2 0 2-1.5 4-1.5S8 9 10 9s2-1.5 4-1.5S16 9 18 9s2-1.5 4-1.5M2 14c2 0 2-1.5 4-1.5S8 14 10 14s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5M2 19c2 0 2-1.5 4-1.5S8 19 10 19s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/></svg></div>
           <div class="bd"><span class="kind">Natação · águas abertas</span><h3>Morro da Asa Delta</h3><p>QI 12 do Lago Sul · HSS/WQL Swim Team</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Morro%20da%20Asa%20Delta%20Lago%20Sul%20Bras%C3%ADlia" target="_blank" rel="noopener">Ver no mapa →</a></div>
         </article>
         <article class="loc">
-          <div class="ph">[FOTO DO TREINO COLETIVO]</div>
+          <img class="ph" src="hss-grupo.jpg" alt="Atletas da HSS reunidos depois de uma prova" loading="lazy" style="object-position:50% 30%">
           <div class="bd"><span class="kind">Fins de semana</span><h3>Treinos coletivos e simulados</h3><p>Simulados de prova e transições, com local divulgado na planilha da semana.</p></div>
         </article>
       </div>
@@ -491,6 +593,45 @@ footer svg{height:30px;width:auto;color:#fff}
         <p class="eyebrow">Planos</p>
         <h2 id="plan-title">Escolha sua modalidade e o período.</h2>
         <p>Quanto maior o período, menor a mensalidade.</p>
+      </div>
+      <div class="quiz" id="quiz">
+        <div class="quiz-head"><h3>Qual plano é para mim?</h3><p>Responda e veja a indicação na hora.</p></div>
+        <form id="quiz-form" onsubmit="return false">
+          <fieldset>
+            <legend>1. O que você quer treinar?</legend>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="mod" value="corrida"><span>Corrida</span></label>
+              <label class="opt"><input type="radio" name="mod" value="ciclismo"><span>Ciclismo</span></label>
+              <label class="opt"><input type="radio" name="mod" value="natacao"><span>Natação</span></label>
+              <label class="opt"><input type="radio" name="mod" value="duathlon"><span>Duathlon</span></label>
+              <label class="opt"><input type="radio" name="mod" value="aquathlon"><span>Aquathlon</span></label>
+              <label class="opt"><input type="radio" name="mod" value="triathlon"><span>Triathlon</span></label>
+              <label class="opt"><input type="radio" name="mod" value="xterra"><span>Xterra</span></label>
+            </div>
+          </fieldset>
+          <fieldset id="q-swim" hidden>
+            <legend>2. Como prefere treinar a natação?</legend>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="swim" value="online"><span>Planilha online, nado onde quiser</span></label>
+              <label class="opt"><input type="radio" name="swim" value="presencial"><span>Presencial, com a equipe na AABR e na Asa Delta</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span class="qn">2</span>. Por quanto tempo pensa em treinar?</legend>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="per" value="mensal"><span>Quero começar e sentir</span></label>
+              <label class="opt"><input type="radio" name="per" value="semestral"><span>Uma temporada (6 meses)</span></label>
+              <label class="opt"><input type="radio" name="per" value="anual"><span>O ano todo, com meta longa</span></label>
+            </div>
+          </fieldset>
+        </form>
+        <div class="quiz-result" id="quiz-result" hidden aria-live="polite">
+          <p>Indicação para você<b id="qr-plan"></b><span id="qr-price"></span></p>
+          <div class="acts">
+            <button type="button" class="btn btn-outline" id="qr-see">Ver o plano</button>
+            <a class="btn btn-primary" id="qr-wa" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>Quero esse plano</a>
+          </div>
+        </div>
       </div>
       <div class="toggle" role="group" aria-label="Período do plano">
         <button type="button" data-period="anual" aria-pressed="true">Anual</button>
@@ -536,17 +677,15 @@ footer svg{height:30px;width:auto;color:#fff}
     </div>
   </section>
 
-  <section id="depoimentos" aria-labelledby="dep-title">
+  <section id="provas" aria-labelledby="prov-title">
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow">Quem treina com a HSS</p>
-        <h2 id="dep-title">O que dizem os atletas.</h2>
+        <p class="eyebrow">Calendário</p>
+        <h2 id="prov-title">Próximas provas.</h2>
+        <p>Escolha seu próximo objetivo e treine para ele com a HSS.</p>
       </div>
-      <div class="quotes">
-        <figure class="quote"><blockquote>[DEPOIMENTO REAL DO ATLETA 1: objetivo, resultado e como foi treinar com a HSS.]</blockquote><figcaption class="who"><span class="av" aria-hidden="true">A1</span><span><b>[Nome do atleta]</b><span>[Modalidade · prova ou resultado]</span></span></figcaption></figure>
-        <figure class="quote"><blockquote>[DEPOIMENTO REAL DO ATLETA 2: de preferência alguém que começou do zero.]</blockquote><figcaption class="who"><span class="av" aria-hidden="true">A2</span><span><b>[Nome do atleta]</b><span>[Modalidade · prova ou resultado]</span></span></figcaption></figure>
-        <figure class="quote"><blockquote>[DEPOIMENTO REAL DO ATLETA 3: de preferência um atleta de alto rendimento.]</blockquote><figcaption class="who"><span class="av" aria-hidden="true">A3</span><span><b>[Nome do atleta]</b><span>[Modalidade · prova ou resultado]</span></span></figcaption></figure>
-      </div>
+      <div class="races" id="races"><noscript><p>Ative o JavaScript para ver o calendário.</p></noscript></div>
+      <p class="note">Datas divulgadas pelos organizadores. Confirme sempre no site oficial da prova antes de se inscrever.</p>
     </div>
   </section>
 
@@ -662,6 +801,72 @@ footer svg{height:30px;width:auto;color:#fff}
   }
   buttons.forEach(function (b) { b.addEventListener('click', function () { current = b.dataset.period; setPeriod(current); planLinks(); }); });
   setPeriod('anual'); planLinks();
+
+  /* ===== CALENDÁRIO: para atualizar, edite só esta lista (data no formato AAAA-MM-DD) ===== */
+  var PROVAS = [
+    { data: '2026-12-06', nome: 'Copa Brasília de Triathlon', tipo: 'Triathlon · Sprint, Olímpico e Aquathlon', local: 'Brasília, DF' },
+    { data: '2026-12-06', nome: 'Corrida GP Brasil · Etapa DF', tipo: 'Corrida · 5, 10 e 15 km', local: 'Brasília, DF' },
+    { data: '2026-12-20', nome: 'Circuito Caixa de Corridas', tipo: 'Corrida · 5 e 10 km', local: 'Esplanada dos Ministérios, Brasília' },
+    { data: '2027-04-18', nome: 'IRONMAN 70.3 Brasília', tipo: 'Triathlon · 1,9 km / 90 km / 21,1 km', local: 'Brasília, DF' },
+    { data: '2027-06-13', nome: 'IRONMAN Brasil', tipo: 'Triathlon · 3,8 km / 180 km / 42,2 km', local: 'Florianópolis, SC' },
+    { data: '2027-08-08', nome: 'IRONMAN 70.3 Rio de Janeiro', tipo: 'Triathlon · 70.3', local: 'Rio de Janeiro, RJ' },
+    { data: '2027-09-19', nome: 'IRONMAN 70.3 São Paulo', tipo: 'Triathlon · 70.3', local: 'São Paulo, SP' }
+  ];
+  var MESES = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+  (function () {
+    var box = document.getElementById('races'); if (!box) return;
+    var hoje = new Date(); hoje.setHours(0,0,0,0);
+    var prox = PROVAS.map(function (p) { var d = p.data.split('-'); return Object.assign({ d: new Date(+d[0], +d[1]-1, +d[2]) }, p); })
+      .filter(function (p) { return p.d >= hoje; })
+      .sort(function (a, b) { return a.d - b.d; }).slice(0, 6);
+    if (!prox.length) { box.innerHTML = '<p>Novas provas em breve.</p>'; return; }
+    box.innerHTML = '';
+    prox.forEach(function (p) {
+      var dias = Math.round((p.d - hoje) / 864e5);
+      var art = document.createElement('article'); art.className = 'race' + (dias <= 14 ? ' soon' : '');
+      var msg = 'Olá, Henrique! Quero me preparar para a prova ' + p.nome + ' com a HSS.';
+      art.innerHTML = '<div class="dt"><b>' + p.d.getDate() + '</b><span>' + MESES[p.d.getMonth()] + (p.d.getFullYear() !== hoje.getFullYear() ? ' ' + String(p.d.getFullYear()).slice(2) : '') + '</span></div>' +
+        '<div class="inf">' + (dias <= 14 ? '<span class="tag-soon">' + (dias === 0 ? 'Hoje' : 'Em ' + dias + ' dias') + '</span>' : '') +
+        '<h3></h3><p class="tp"></p><p class="lc"></p>' +
+        '<a target="_blank" rel="noopener" href="' + WA + encodeURIComponent(msg) + '">Quero treinar para essa prova →</a></div>';
+      art.querySelector('h3').textContent = p.nome;
+      art.querySelector('.tp').textContent = p.tipo;
+      art.querySelector('.lc').textContent = p.local;
+      box.appendChild(art);
+    });
+  })();
+
+  /* ===== QUESTIONÁRIO ===== */
+  (function () {
+    var form = document.getElementById('quiz-form'); if (!form) return;
+    var swimQ = document.getElementById('q-swim'), res = document.getElementById('quiz-result');
+    var NOMES = { corrida: 'Corrida', ciclismo: 'Ciclismo', natacao: 'Natação', duathlon: 'Duathlon', aquathlon: 'Aquathlon', triathlon: 'Triathlon', xterra: 'Xterra' };
+    var PER = { anual: 'no plano anual (12 parcelas)', semestral: 'no plano semestral (6 parcelas)', mensal: 'no plano mensal' };
+    var picked = null;
+    function val(n) { var e = form.querySelector('input[name="' + n + '"]:checked'); return e ? e.value : null; }
+    function update() {
+      var mod = val('mod'), swim = val('swim'), per = val('per');
+      var needSwim = mod === 'triathlon' || mod === 'xterra';
+      swimQ.hidden = !needSwim;
+      form.querySelectorAll('.qn').forEach(function (s) { s.textContent = needSwim ? '3' : '2'; });
+      if (!mod || !per || (needSwim && !swim)) { res.hidden = true; return; }
+      var idx = ({ corrida: 0, ciclismo: 0, natacao: 0, duathlon: 1, aquathlon: 1 })[mod];
+      if (needSwim) idx = swim === 'presencial' ? 3 : 2;
+      picked = plans[idx];
+      var nome = picked.querySelector('h3').textContent.trim();
+      var v = Number(picked.dataset[per]);
+      document.getElementById('qr-plan').textContent = nome.indexOf(NOMES[mod]) === -1 ? nome + ' · ' + NOMES[mod] : nome;
+      document.getElementById('qr-price').textContent = 'R$ ' + v + ' por mês ' + PER[per] + '.';
+      var msg = 'Olá, Henrique! Fiz o teste no site da HSS. Quero treinar ' + NOMES[mod] + ' e a indicação foi o plano ' + nome + ' (' + per + ').' + (needSwim ? ' Natação ' + swim + '.' : '') + ' Pode me passar mais detalhes?';
+      document.getElementById('qr-wa').href = WA + encodeURIComponent(msg);
+      res.hidden = false;
+      current = per; setPeriod(per); planLinks();
+      plans.forEach(function (p) { p.classList.toggle('picked', p === picked); });
+    }
+    form.addEventListener('change', update);
+    document.getElementById('qr-see').addEventListener('click', function () { if (picked) picked.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+  })();
+
 
   var form = document.getElementById('lead');
   form.addEventListener('submit', function (e) {
